@@ -1731,6 +1731,331 @@ https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
 
 
 
+```m3u
+#EXTINF:-1 tvg-id="5Sport 4K" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/29dd3c0758fa5a46fb2ea9692ab50369.png?d=1792065079" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/29dd3c0758fa5a46fb2ea9692ab50369/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",5Sport 4K
+http://tv.bcumedia.pro/29dd3c0758fa5a46fb2ea9692ab50369/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="5Sport Gold HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7a62ed417bb9289ae3c09ee94761fe6b.png?d=1792065079" catchup-days="0",5Sport Gold HD
+http://tv.bcumedia.pro/7a62ed417bb9289ae3c09ee94761fe6b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="5Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7ab612ccf5356720714009bb7b79c050.png?d=1795359060" catchup-days="0",5Sport HD
+http://tv.bcumedia.pro/7ab612ccf5356720714009bb7b79c050/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="5Sport Live HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/96a8a01f2144e56bf6ec022e687551f9.png?d=1792065079" catchup-days="0",5Sport Live HD
+http://tv.bcumedia.pro/96a8a01f2144e56bf6ec022e687551f9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="5Sport Plus HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/5c67ec57d68a4ac082025d39cfd24fe1.png?d=1792065079" catchup-days="0",5Sport Plus HD
+http://tv.bcumedia.pro/5c67ec57d68a4ac082025d39cfd24fe1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="5Sport Stars HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/193235c4e79c47d8fb32bddbf04c25ca.png?d=1792065079" catchup-days="0",5Sport Stars HD
+http://tv.bcumedia.pro/193235c4e79c47d8fb32bddbf04c25ca/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/8e22235474243d5fcbf0b25059d5d90b.png?d=1792065079" catchup-days="0",Arena 4 HD
+http://tv.bcumedia.pro/8e22235474243d5fcbf0b25059d5d90b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Fight Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/8d4e3ad947da907aaf94b57b5660efb6.png?d=1797532249" catchup-days="0",Arena Fight Serbia HD
+http://tv.bcumedia.pro/8d4e3ad947da907aaf94b57b5660efb6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Premium 1 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/8ccba263f38383b69c0825cedf43448e.png?d=1797574849" catchup-days="0",Arena Premium 1 Serbia HD
+http://tv.bcumedia.pro/8ccba263f38383b69c0825cedf43448e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Premium 2 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4dcfb0aa649075fc75f80602642ebd94.png?d=1797574849" catchup-days="0",Arena Premium 2 Serbia HD
+http://tv.bcumedia.pro/4dcfb0aa649075fc75f80602642ebd94/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Premium 3 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7f985e040504f986fdd718a179a4bacb.png?d=1797574849" catchup-days="0",Arena Premium 3 Serbia HD
+http://tv.bcumedia.pro/7f985e040504f986fdd718a179a4bacb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 1 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6eeb66475da205b564946249e671933b.png?d=1797532249" catchup-days="0",Arena Sport 1 Serbia HD
+http://tv.bcumedia.pro/6eeb66475da205b564946249e671933b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 1x2 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/3842d4692041afba6a5f5e27164c38e6.png?d=1797532249" catchup-days="0",Arena Sport 1x2 Serbia HD
+http://tv.bcumedia.pro/3842d4692041afba6a5f5e27164c38e6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 2 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/64396983ebc39ed64cc1165624a5512a.png?d=1797532249" catchup-days="0",Arena Sport 2 Serbia HD
+http://tv.bcumedia.pro/64396983ebc39ed64cc1165624a5512a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 3 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a3af5a90ff376ce76b60602155499236.png?d=1797532249" catchup-days="0",Arena Sport 3 Serbia HD
+http://tv.bcumedia.pro/a3af5a90ff376ce76b60602155499236/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 4 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/2975c2bc06a6a8de0d7ca7d3cf209da6.png?d=1797532249" catchup-days="0",Arena Sport 4 Serbia HD
+http://tv.bcumedia.pro/2975c2bc06a6a8de0d7ca7d3cf209da6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Arena Sport 5 Serbia HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d8f3415dd4ea84b4e68e3540bc4dfe75.png?d=1797532249" catchup-days="0",Arena Sport 5 Serbia HD
+http://tv.bcumedia.pro/d8f3415dd4ea84b4e68e3540bc4dfe75/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Bein Sports 1 France HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a9bb3c269d9ecb69301f66cf2c18dc00.png?d=1792063883" catchup-days="0",Bein Sports 1 France HD
+http://tv.bcumedia.pro/a9bb3c269d9ecb69301f66cf2c18dc00/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Bein Sports 2 France HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4a917faf835a87fb0d71ce648f6f30ba.png?d=1792063883" catchup-days="0",Bein Sports 2 France HD
+http://tv.bcumedia.pro/4a917faf835a87fb0d71ce648f6f30ba/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Bein Sports 3 France HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e49e04c0d7485662174335db6fad5607.png?d=1797504067" catchup-days="0",Bein Sports 3 France HD
+http://tv.bcumedia.pro/e49e04c0d7485662174335db6fad5607/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Bein Sports USA HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/0418d5edd15edc86b08cd40c93304cd2.png?d=1792063883" catchup-days="0",Bein Sports USA HD
+http://tv.bcumedia.pro/0418d5edd15edc86b08cd40c93304cd2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Best4Sport TV 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4bcd3b9e4a19fb2d3bf987577ca8932d.png?d=1792063883" catchup-days="0",Best4Sport TV 1 HD
+http://tv.bcumedia.pro/4bcd3b9e4a19fb2d3bf987577ca8932d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Best4Sport TV 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6a7ba94479330d0e5f2d05004e4f5bd0.png?d=1792063883" catchup-days="0",Best4Sport TV 2 HD
+http://tv.bcumedia.pro/6a7ba94479330d0e5f2d05004e4f5bd0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal 11 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e3168598010108a8d11b6f38916407c6.png?d=1792065079" catchup-days="0",Canal 11 Portugal HD
+http://tv.bcumedia.pro/e3168598010108a8d11b6f38916407c6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Foot France HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/c697d2c26c7ac91993102116c5f8c334.png?d=1792585277" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c697d2c26c7ac91993102116c5f8c334/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Canal+ Foot France HD
+http://tv.bcumedia.pro/c697d2c26c7ac91993102116c5f8c334/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Sport 2 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/cd3c2fea4752cd0b2e2998797796bfbc.png?d=1792063273" catchup-days="0",Canal+ Sport 2 Poland HD
+http://tv.bcumedia.pro/cd3c2fea4752cd0b2e2998797796bfbc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Sport 3 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/aba59df5048d13da3b2730b4c4dc2284.png?d=1792063273" catchup-days="0",Canal+ Sport 3 Poland HD
+http://tv.bcumedia.pro/aba59df5048d13da3b2730b4c4dc2284/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Sport 4 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/43dda8e0c452ad15b70f585c3f5a9041.png?d=1792063273" catchup-days="0",Canal+ Sport 4 Poland HD
+http://tv.bcumedia.pro/43dda8e0c452ad15b70f585c3f5a9041/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Sport 5 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/58f5aecb2e0d00009b628ce1b8b1a954.png?d=1792063273" catchup-days="0",Canal+ Sport 5 Poland HD
+http://tv.bcumedia.pro/58f5aecb2e0d00009b628ce1b8b1a954/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Canal+ Sport Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/0cd8151e61f17ad4df23c53b719c7b8a.png?d=1794551463" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/0cd8151e61f17ad4df23c53b719c7b8a/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Canal+ Sport Poland HD
+http://tv.bcumedia.pro/0cd8151e61f17ad4df23c53b719c7b8a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="CT Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/bb8ddee49b4467ad6f7195acde1cd2dc.png?d=1792065683" catchup-days="0",CT Sport HD
+http://tv.bcumedia.pro/bb8ddee49b4467ad6f7195acde1cd2dc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="DAZN 1 Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/801b1c71bacba0ad14d953f803f8535b.png?d=1796752864" catchup-days="0",DAZN 1 Deutsch HD
+http://tv.bcumedia.pro/801b1c71bacba0ad14d953f803f8535b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="DAZN 2 Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/21a63b4107eb61f960273c74837b0466.png?d=1796752864" catchup-days="0",DAZN 2 Deutsch HD
+http://tv.bcumedia.pro/21a63b4107eb61f960273c74837b0466/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Diema Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/94ed18fab9b1771213848caf47843fbf.png?d=1726502417" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/94ed18fab9b1771213848caf47843fbf/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Diema Sport 1 HD
+http://tv.bcumedia.pro/94ed18fab9b1771213848caf47843fbf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Diema Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/cb8b31c2deb92e1062ee9e15855f8443.png?d=1726502417" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/cb8b31c2deb92e1062ee9e15855f8443/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Diema Sport 2 HD
+http://tv.bcumedia.pro/cb8b31c2deb92e1062ee9e15855f8443/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Diema Sport 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a7825109da1b18de216aae22e00dda0c.png?d=1726502417" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/a7825109da1b18de216aae22e00dda0c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Diema Sport 3 HD
+http://tv.bcumedia.pro/a7825109da1b18de216aae22e00dda0c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eleven Sports 3 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/40daf52c1294df8f0eb4084a1258dbb6.png?d=1792065079" catchup-days="0",Eleven Sports 3 Poland HD
+http://tv.bcumedia.pro/40daf52c1294df8f0eb4084a1258dbb6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eleven Sports 4 Poland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6f7d92052536c4bd79672d9cf0461b30.png?d=1792065079" catchup-days="0",Eleven Sports 4 Poland HD
+http://tv.bcumedia.pro/6f7d92052536c4bd79672d9cf0461b30/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 1 Holland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9df6d2490900f5ea8845f546aa0c5f24.png?d=1792063883" catchup-days="0",ESPN 1 Holland HD
+http://tv.bcumedia.pro/9df6d2490900f5ea8845f546aa0c5f24/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 1 USA HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6622793355cebcb861cfc5aca3b895cf.png?d=1792063883" catchup-days="0",ESPN 1 USA HD
+http://tv.bcumedia.pro/6622793355cebcb861cfc5aca3b895cf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 2 Holland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/40e8cffca4087b223df7a2829c2c215b.png?d=1792063883" catchup-days="0",ESPN 2 Holland HD
+http://tv.bcumedia.pro/40e8cffca4087b223df7a2829c2c215b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 2 USA HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d8eb72441778499e86b1e84e11000db5.png?d=1792063883" catchup-days="0",ESPN 2 USA HD
+http://tv.bcumedia.pro/d8eb72441778499e86b1e84e11000db5/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 3 Holland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b666ed86fad8ebab4c6445017148288f.png?d=1792063883" catchup-days="0",ESPN 3 Holland HD
+http://tv.bcumedia.pro/b666ed86fad8ebab4c6445017148288f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ESPN 4 Holland HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/62cf52bc24cd3acfa594f7d00e6d3526.png?d=1792063883" catchup-days="0",ESPN 4 Holland HD
+http://tv.bcumedia.pro/62cf52bc24cd3acfa594f7d00e6d3526/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eurosport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/f8cd78967a770c914d669ac365b34d20.png?d=1785688232" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/f8cd78967a770c914d669ac365b34d20/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Eurosport 1 HD
+http://tv.bcumedia.pro/f8cd78967a770c914d669ac365b34d20/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eurosport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/f643cad0cc07937f61397ccbeb15903e.png?d=1792068676" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/f643cad0cc07937f61397ccbeb15903e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Eurosport 1 HD 50fps
+http://tv.bcumedia.pro/f643cad0cc07937f61397ccbeb15903e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eurosport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9c834999192699a65840d8c066bc4253.png?d=1795783263" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/9c834999192699a65840d8c066bc4253/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Eurosport 2 HD
+http://tv.bcumedia.pro/9c834999192699a65840d8c066bc4253/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Eurosport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/dfa94b58d7f93a3c1d6556089f919b38.png?d=1792071675" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/dfa94b58d7f93a3c1d6556089f919b38/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Eurosport 2 HD 50fps
+http://tv.bcumedia.pro/dfa94b58d7f93a3c1d6556089f919b38/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Extreme Sports HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d4cd7b53eb656c22c9c183d2cf1702c3.png?d=1792068676" catchup-days="0",Extreme Sports HD
+http://tv.bcumedia.pro/d4cd7b53eb656c22c9c183d2cf1702c3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="FightBox HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e15548d33a7fa06bc83bb6027c649fb3.png?d=1792077678" catchup-days="0",FightBox HD
+http://tv.bcumedia.pro/e15548d33a7fa06bc83bb6027c649fb3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Go3 Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e8356b27dfc003c581b75e20620f0293.png?d=1796112646" catchup-days="0",Go3 Sport 2 HD
+http://tv.bcumedia.pro/e8356b27dfc003c581b75e20620f0293/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Go3 Sport 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/81333c4e9b6f0ed38406b392666f9bc9.png?d=1792063883" catchup-days="0",Go3 Sport 3 HD
+http://tv.bcumedia.pro/81333c4e9b6f0ed38406b392666f9bc9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Go3 Sport 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6a0e0e185494779a292d8b256100a5f2.png?d=1792063273" catchup-days="0",Go3 Sport 4 HD
+http://tv.bcumedia.pro/6a0e0e185494779a292d8b256100a5f2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Go3 Sport Open HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/292fd46e1bb67d440e223b3a532b268a.png?d=1779433824" catchup-days="0",Go3 Sport Open HD
+http://tv.bcumedia.pro/292fd46e1bb67d440e223b3a532b268a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KHL HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/8a0956c97c0eba87b2f6b843908b3158.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/8a0956c97c0eba87b2f6b843908b3158/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",KHL HD
+http://tv.bcumedia.pro/8a0956c97c0eba87b2f6b843908b3158/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KHL Prime HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/231142dca683b52f428af4fa9a3b7d6d.png?d=1795782646" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/231142dca683b52f428af4fa9a3b7d6d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",KHL Prime HD
+http://tv.bcumedia.pro/231142dca683b52f428af4fa9a3b7d6d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KHL Prime HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e11f78d777bceb5aac3e2e973588f467.png?d=1786472448" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/e11f78d777bceb5aac3e2e973588f467/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",KHL Prime HD 50fps
+http://tv.bcumedia.pro/e11f78d777bceb5aac3e2e973588f467/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="M4 Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/23a8ee41a7835798401a790fd4887d55.png?d=1792065079" catchup-days="0",M4 Sport HD
+http://tv.bcumedia.pro/23a8ee41a7835798401a790fd4887d55/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Match 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/499e9a1ba90efc1ba9bf3e8a65702a65.png?d=1792065079" catchup-days="0",Match 4 HD
+http://tv.bcumedia.pro/499e9a1ba90efc1ba9bf3e8a65702a65/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Max Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/60271a523e9d9f9cd287e7caddd557e6.png?d=1786460438" catchup-days="0",Max Sport 1 HD
+http://tv.bcumedia.pro/60271a523e9d9f9cd287e7caddd557e6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Max Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a9e64ff57b2ffae9fddbc642985380ef.png?d=1786460438" catchup-days="0",Max Sport 2 HD
+http://tv.bcumedia.pro/a9e64ff57b2ffae9fddbc642985380ef/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Max Sport 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/153006eadf49f24b8e6689a3c37b2540.png?d=1786460438" catchup-days="0",Max Sport 3 HD
+http://tv.bcumedia.pro/153006eadf49f24b8e6689a3c37b2540/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Max Sport 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4d0f0a96edba0b78bd06bf36465ad71b.png?d=1786460438" catchup-days="0",Max Sport 4 HD
+http://tv.bcumedia.pro/4d0f0a96edba0b78bd06bf36465ad71b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="MLB Network HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/256dbd4117154f3d69abb00a2ccb2b88.png?d=1792068078" catchup-days="0",MLB Network HD
+http://tv.bcumedia.pro/256dbd4117154f3d69abb00a2ccb2b88/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="MMA-TV HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/18f95f876cd65c2384db322988f734eb.png?d=1791292880" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/18f95f876cd65c2384db322988f734eb/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",MMA-TV HD
+http://tv.bcumedia.pro/18f95f876cd65c2384db322988f734eb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="NFL Network HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/04c9cb7f4ff308f3642bb0a456b59c4a.png?d=1792068078" catchup-days="0",NFL Network HD
+http://tv.bcumedia.pro/04c9cb7f4ff308f3642bb0a456b59c4a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="NHL Network HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/bdd2278b63aadc050b229358eb2154de.png?d=1792065079" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/bdd2278b63aadc050b229358eb2154de/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",NHL Network HD
+http://tv.bcumedia.pro/bdd2278b63aadc050b229358eb2154de/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nova Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/67f8d74e308d3be537929c3e2c87f78a.png?d=1795357851" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/67f8d74e308d3be537929c3e2c87f78a/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nova Sport 1 Czech HD
+http://tv.bcumedia.pro/67f8d74e308d3be537929c3e2c87f78a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nova Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d9fcab74d822f1828ae7676e8e02d171.png?d=1795357851" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d9fcab74d822f1828ae7676e8e02d171/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nova Sport 2 Czech HD
+http://tv.bcumedia.pro/d9fcab74d822f1828ae7676e8e02d171/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nova Sport 5 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/f124a1d61a717fe1487218e053bfca5c.png?d=1795357851" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/f124a1d61a717fe1487218e053bfca5c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nova Sport 5 Czech HD
+http://tv.bcumedia.pro/f124a1d61a717fe1487218e053bfca5c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nova Sport 6 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/53f2328b540f093c238ade23758bcc9f.png?d=1795357851" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/53f2328b540f093c238ade23758bcc9f/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nova Sport 6 Czech HD
+http://tv.bcumedia.pro/53f2328b540f093c238ade23758bcc9f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nova Sport Bulgaria HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e8b1d493c59cf6bcd1ef44e32f94cc7b.png?d=1726837625" catchup-days="0",Nova Sport Bulgaria HD
+http://tv.bcumedia.pro/e8b1d493c59cf6bcd1ef44e32f94cc7b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Oneplay Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b54258811e1e1efff4031dc298b7ca01.png?d=1792065079" catchup-days="0",Oneplay Sport 2 HD
+http://tv.bcumedia.pro/b54258811e1e1efff4031dc298b7ca01/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Oneplay Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a19c73d766eef5997a72a7c7097a7b79.png?d=1792065079" catchup-days="0",Oneplay Sport 1 HD
+http://tv.bcumedia.pro/a19c73d766eef5997a72a7c7097a7b79/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Premier Sport 3 Czech HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/eef50bb4f51292555c0c9634025baa0c.png?d=1792065079" catchup-days="0",Premier Sport 3 Czech HD
+http://tv.bcumedia.pro/eef50bb4f51292555c0c9634025baa0c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="OKKO Спорт HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/cd1aeff9e475b98ea7248f7ed5ba32ed.png?d=1792065683" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/cd1aeff9e475b98ea7248f7ed5ba32ed/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",OKKO Спорт HD
+http://tv.bcumedia.pro/cd1aeff9e475b98ea7248f7ed5ba32ed/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ONE Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/834dc2c2eda473f41203a67c5721fb8b.png?d=1792065079" catchup-days="0",ONE Sport 2 HD
+http://tv.bcumedia.pro/834dc2c2eda473f41203a67c5721fb8b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ONE Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7b79cdecf8e2cab7a6d3bb4375251b9e.png?d=1792065079" catchup-days="0",ONE Sport HD
+http://tv.bcumedia.pro/7b79cdecf8e2cab7a6d3bb4375251b9e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Polsat Sport Fight HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b6400d19ce3382287d303c857c60a725.png?d=1792065079" catchup-days="0",Polsat Sport Fight HD
+http://tv.bcumedia.pro/b6400d19ce3382287d303c857c60a725/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Polsat Sport Premium 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/5b904bff333bc9ea1a28cf8c366c0d6c.png?d=1793627461" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5b904bff333bc9ea1a28cf8c366c0d6c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Polsat Sport Premium 1 HD
+http://tv.bcumedia.pro/5b904bff333bc9ea1a28cf8c366c0d6c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Polsat Sport Premium 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/98818826a59f4b4e999867a847c2cd44.png?d=1793627461" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/98818826a59f4b4e999867a847c2cd44/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Polsat Sport Premium 2 HD
+http://tv.bcumedia.pro/98818826a59f4b4e999867a847c2cd44/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Premier Sport 1 Czech HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/8e5de649dcb305974a9d68edaf31de23.png?d=1792066879" catchup-days="0",Premier Sport 1 Czech HD
+http://tv.bcumedia.pro/8e5de649dcb305974a9d68edaf31de23/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Prima Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/fc4b0185cc6fff60aab0042822b4f04c.png?d=1792063273" catchup-days="0",Prima Sport 1 HD
+http://tv.bcumedia.pro/fc4b0185cc6fff60aab0042822b4f04c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Prima Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/fc3d7e375a0bc9d20a1ae8149bb2f246.png?d=1792063273" catchup-days="0",Prima Sport 2 HD
+http://tv.bcumedia.pro/fc3d7e375a0bc9d20a1ae8149bb2f246/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Prima Sport 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/80da0bd3d07d2d44d3f8a694c940bbbc.png?d=1792063273" catchup-days="0",Prima Sport 3 HD
+http://tv.bcumedia.pro/80da0bd3d07d2d44d3f8a694c940bbbc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Prime Fight HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/f14caaa3af532037f7dfa395ab67901d.png?d=1792062676" catchup-days="0",Prime Fight HD
+http://tv.bcumedia.pro/f14caaa3af532037f7dfa395ab67901d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Q Sport Int. HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/cb1fd679d8c067495d031fa1ceb89a7d.png?d=1783189235" catchup-days="0",Q Sport Int. HD
+http://tv.bcumedia.pro/cb1fd679d8c067495d031fa1ceb89a7d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Qazsport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4653c176c85d77e720a810372b5626f6.png?d=1792067470" catchup-days="0",Qazsport HD
+http://tv.bcumedia.pro/4653c176c85d77e720a810372b5626f6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ring HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/0f68f1f210449c3f354e69eb9bd18b97.png?d=1787031642" catchup-days="0",Ring HD
+http://tv.bcumedia.pro/0f68f1f210449c3f354e69eb9bd18b97/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="RMC Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6b731c098398ad6edfd2e745c89af526.png?d=1792065079" catchup-days="0",RMC Sport 1 HD
+http://tv.bcumedia.pro/6b731c098398ad6edfd2e745c89af526/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Setanta Sports 1 Baltic HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/11460118eea8bc756c92036484aa96a0.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/11460118eea8bc756c92036484aa96a0/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Setanta Sports 1 Baltic HD
+http://tv.bcumedia.pro/11460118eea8bc756c92036484aa96a0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Setanta Sports 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/988bc2ee400703f47f50e192e573e177.png?d=1795071666" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/988bc2ee400703f47f50e192e573e177/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Setanta Sports 1 HD
+http://tv.bcumedia.pro/988bc2ee400703f47f50e192e573e177/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Setanta Sports 2 Baltic HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/faf218ee9a121e4420e71ffebca81ce5.png?d=1792063273" catchup-days="0",Setanta Sports 2 Baltic HD
+http://tv.bcumedia.pro/faf218ee9a121e4420e71ffebca81ce5/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Setanta Sports 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9c2eb891b1d1913f3f3165b0063574f6.png?d=1795072251" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/9c2eb891b1d1913f3f3165b0063574f6/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Setanta Sports 2 HD
+http://tv.bcumedia.pro/9c2eb891b1d1913f3f3165b0063574f6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Bundesliga Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6f06c754fd1687a24acf434cef16.png?d=1761056114" catchup-days="0",Sky Sport Bundesliga Deutsch HD
+http://tv.bcumedia.pro/6f06c754fd1687a24acf434cef16/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport F1 Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/5ed59174077ff161f4fd7010758177c3.png?d=1761122715" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5ed59174077ff161f4fd7010758177c3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Sky Sport F1 Deutsch HD
+http://tv.bcumedia.pro/5ed59174077ff161f4fd7010758177c3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Golf Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d8b6966f9832126665813451703c5c59.png?d=1761056114" catchup-days="0",Sky Sport Golf Deutsch HD
+http://tv.bcumedia.pro/d8b6966f9832126665813451703c5c59/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Mix Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/57fc19fb73bf54f8a1da2f2a5735adc0.png?d=1791543685" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/57fc19fb73bf54f8a1da2f2a5735adc0/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Sky Sport Mix Deutsch HD
+http://tv.bcumedia.pro/57fc19fb73bf54f8a1da2f2a5735adc0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Premier League Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/23201a4be66a5a78ebcf2f099f2f2818.png?d=1761122715" catchup-days="0",Sky Sport Premier League Deutsch HD
+http://tv.bcumedia.pro/23201a4be66a5a78ebcf2f099f2f2818/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Tennis Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/ad9cc0cf402f38c647d71d2728c359a7.png?d=1761061815" catchup-days="0",Sky Sport Tennis Deutsch HD
+http://tv.bcumedia.pro/ad9cc0cf402f38c647d71d2728c359a7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sport Top Event Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/3bc107c0afa7fc5c4aec7b75299518b1.png?d=1791541878" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/3bc107c0afa7fc5c4aec7b75299518b1/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Sky Sport Top Event Deutsch HD
+http://tv.bcumedia.pro/3bc107c0afa7fc5c4aec7b75299518b1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sports Action British HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6e3140d5e922c9542c81bd14aee3e6db.png?d=1779438040" catchup-days="0",Sky Sports Action British HD
+http://tv.bcumedia.pro/6e3140d5e922c9542c81bd14aee3e6db/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sports F1 British HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/059a916f46786752d2d4857eeddcc499.png?d=1779438040" catchup-days="0",Sky Sports F1 British HD
+http://tv.bcumedia.pro/059a916f46786752d2d4857eeddcc499/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sports Golf British HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/97e79444b3f7267ff458b71e985147a8.png?d=1779438641" catchup-days="0",Sky Sports Golf British HD
+http://tv.bcumedia.pro/97e79444b3f7267ff458b71e985147a8/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sports Mix British HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e80890ee39a4f0c878c18a366b33f201.png?d=1779438641" catchup-days="0",Sky Sports Mix British HD
+http://tv.bcumedia.pro/e80890ee39a4f0c878c18a366b33f201/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sky Sports Premier League British HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/33a64de2db6a8565550cb16c7bd48c62.png?d=1779438641" catchup-days="0",Sky Sports Premier League British HD
+http://tv.bcumedia.pro/33a64de2db6a8565550cb16c7bd48c62/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport 1 Deutsch HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/eafeba3723fcfd632f8ab7955dbe1476.png?d=1792065079" catchup-days="0",Sport 1 Deutsch HD
+http://tv.bcumedia.pro/eafeba3723fcfd632f8ab7955dbe1476/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport 1 Hungary HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6d6fda20714a5fb09cd4d4e0c4c14341.png?d=1792065079" catchup-days="0",Sport 1 Hungary HD
+http://tv.bcumedia.pro/6d6fda20714a5fb09cd4d4e0c4c14341/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport 1 Lietuva HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/932eab5d9b74f520d1f0688c3011ede2.png?d=1792063883" catchup-days="0",Sport 1 Lithuania HD
+http://tv.bcumedia.pro/932eab5d9b74f520d1f0688c3011ede2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport 2 Hungary HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/c47f5b9adc8e6f00ad044c305a1d6134.png?d=1792065079" catchup-days="0",Sport 2 Hungary HD
+http://tv.bcumedia.pro/c47f5b9adc8e6f00ad044c305a1d6134/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport 4" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7af186f7480703c277157c345518c433.png?d=1793272219" catchup-days="0",Sport 4
+http://tv.bcumedia.pro/7af186f7480703c277157c345518c433/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 1 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/4945afe37237abf029244dc850eba332.png?d=1792063883" catchup-days="0",Sport TV 1 Portugal HD
+http://tv.bcumedia.pro/4945afe37237abf029244dc850eba332/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 2 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/97f57a81c203b208d9a9615528ac5b2f.png?d=1793628051" catchup-days="0",Sport TV 2 Portugal HD
+http://tv.bcumedia.pro/97f57a81c203b208d9a9615528ac5b2f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 3 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/bd784bf3e1d2baa3d20e37e2ce30525c.png?d=1792063273" catchup-days="0",Sport TV 3 Portugal HD
+http://tv.bcumedia.pro/bd784bf3e1d2baa3d20e37e2ce30525c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 4 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/703ccacf47dffe9406faaa0ca512272a.png?d=1785940841" catchup-days="0",Sport TV 4 Portugal HD
+http://tv.bcumedia.pro/703ccacf47dffe9406faaa0ca512272a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 5 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b66a08b6471bb73a37efcc6305c64e4e.png?d=1785940841" catchup-days="0",Sport TV 5 Portugal HD
+http://tv.bcumedia.pro/b66a08b6471bb73a37efcc6305c64e4e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV 6 Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b3a39142aae7f7bd5ac5e638adbc9a22.png?d=1792063273" catchup-days="0",Sport TV 6 Portugal HD
+http://tv.bcumedia.pro/b3a39142aae7f7bd5ac5e638adbc9a22/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport TV+ Portugal HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/87684e80b105e932eb496d5c7a3eb4dc.png?d=1792065079" catchup-days="0",Sport TV+ Portugal HD
+http://tv.bcumedia.pro/87684e80b105e932eb496d5c7a3eb4dc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Sport+ Qazaqstan HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e18e306413ed7603b46185f3bb79c867.png?d=1792063273" catchup-days="0",Sport+ Qazaqstan HD
+http://tv.bcumedia.pro/e18e306413ed7603b46185f3bb79c867/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="SportDigital Fussball HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/53b72ee13a9b35b0918316c27ca09277.png?d=1792072283" catchup-days="0",SportDigital Fussball HD
+http://tv.bcumedia.pro/53b72ee13a9b35b0918316c27ca09277/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="SuperTennis HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b1411f728b38e9487bd8c27a1558ca5a.png?d=1795073461" catchup-days="0",SuperTennis HD
+http://tv.bcumedia.pro/b1411f728b38e9487bd8c27a1558ca5a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Tennis Channel HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/1b36c0b0abed855ea6bdc96d3d80beaf.png?d=1792068078" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1b36c0b0abed855ea6bdc96d3d80beaf/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Tennis Channel HD
+http://tv.bcumedia.pro/1b36c0b0abed855ea6bdc96d3d80beaf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TNT Sports 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/03bdd707c5f2f518c3d835bf403a5ce7.png?d=1770206115" catchup-days="0",TNT Sports 1 HD
+http://tv.bcumedia.pro/03bdd707c5f2f518c3d835bf403a5ce7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TNT Sports 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/aea47170eb18e6d6ec47143aaeaadaf1.png?d=1770206115" catchup-days="0",TNT Sports 2 HD
+http://tv.bcumedia.pro/aea47170eb18e6d6ec47143aaeaadaf1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TNT Sports 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7fb6a0e94f36fa702c9d98afcd45a02a.png?d=1770206115" catchup-days="0",TNT Sports 3 HD
+http://tv.bcumedia.pro/7fb6a0e94f36fa702c9d98afcd45a02a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TNT Sports 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/702f1c47064f02429c9017627fd41a36.png?d=1770206115" catchup-days="0",TNT Sports 4 HD
+http://tv.bcumedia.pro/702f1c47064f02429c9017627fd41a36/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TVP Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9a8e35007f24a8fe8ed11d19c15402ab.png?d=1795360261" catchup-days="0",TVP Sport HD
+http://tv.bcumedia.pro/9a8e35007f24a8fe8ed11d19c15402ab/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="V Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/bec122ad05a6909a69a3655307e925ef.png?d=1791112279" catchup-days="0",V Sport 1 HD
+http://tv.bcumedia.pro/bec122ad05a6909a69a3655307e925ef/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="V Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/0b39eeaa97b3058f7dd80971df0e67e0.png?d=1791112279" catchup-days="0",V Sport 2 HD
+http://tv.bcumedia.pro/0b39eeaa97b3058f7dd80971df0e67e0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="V Sport 3 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/3987d0d7062420a1172d45fba49d5bb7.png?d=1791112279" catchup-days="0",V Sport 3 HD
+http://tv.bcumedia.pro/3987d0d7062420a1172d45fba49d5bb7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viju+ Sport HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9d62767521ec59fbccb79b3c4959e9d9.png?d=1792065683" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/9d62767521ec59fbccb79b3c4959e9d9/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viju+ Sport HD
+http://tv.bcumedia.pro/9d62767521ec59fbccb79b3c4959e9d9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ziggo Sport 1 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9a76346e28d32472eb386549f1057f58.png?d=1792063883" catchup-days="0",Ziggo Sport 1 HD
+http://tv.bcumedia.pro/9a76346e28d32472eb386549f1057f58/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ziggo Sport 2 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/304ba8cde5bce15f442ace583282b7b6.png?d=1792063883" catchup-days="0",Ziggo Sport 2 HD
+http://tv.bcumedia.pro/304ba8cde5bce15f442ace583282b7b6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ziggo Sport 4 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/137f06bb9d28926aad245ad8533deaff.png?d=1792063883" catchup-days="0",Ziggo Sport 4 HD
+http://tv.bcumedia.pro/137f06bb9d28926aad245ad8533deaff/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ziggo Sport 5 HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7ca0e6ed01d0e668d1d76b2c0be90ab9.png?d=1792063883" catchup-days="0",Ziggo Sport 5 HD
+http://tv.bcumedia.pro/7ca0e6ed01d0e668d1d76b2c0be90ab9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Бокс ТВ HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/c8ecdefd2f0c863b16d8a6f9ef08dd19.png?d=1792069280" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c8ecdefd2f0c863b16d8a6f9ef08dd19/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Бокс ТВ HD
+http://tv.bcumedia.pro/c8ecdefd2f0c863b16d8a6f9ef08dd19/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч!" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e13e088ee752718e45b5370fe9a28c50.png?d=1793553064" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/e13e088ee752718e45b5370fe9a28c50/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! HD
+http://tv.bcumedia.pro/e13e088ee752718e45b5370fe9a28c50/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч!" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/f73d725c97617100849fa80cf39cef28.png?d=1792084881" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/f73d725c97617100849fa80cf39cef28/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! HD 50fps
+http://tv.bcumedia.pro/f73d725c97617100849fa80cf39cef28/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Арена" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/85a775aa23f012044b9461488e689116.png?d=1791291671" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/85a775aa23f012044b9461488e689116/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Арена HD
+http://tv.bcumedia.pro/85a775aa23f012044b9461488e689116/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Боец" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/617593767602230053039217687dcb64.png?d=1794819663" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/617593767602230053039217687dcb64/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Боец HD
+http://tv.bcumedia.pro/617593767602230053039217687dcb64/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Игра" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/3e53181898106d61a9cd9d4b4157b1f0.png?d=1791291671" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/3e53181898106d61a9cd9d4b4157b1f0/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Игра HD
+http://tv.bcumedia.pro/3e53181898106d61a9cd9d4b4157b1f0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Планета" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/2bb3073f87c4e3f55f7fe361aacb8717.png?d=1783348827" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/2bb3073f87c4e3f55f7fe361aacb8717/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Планета
+http://tv.bcumedia.pro/2bb3073f87c4e3f55f7fe361aacb8717/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Премьер" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/c4512b86db2a90013747054fbf775559.png?d=1792945886" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c4512b86db2a90013747054fbf775559/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Премьер HD
+http://tv.bcumedia.pro/c4512b86db2a90013747054fbf775559/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Премьер" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d63e54294c990165ec306a2818cf4573.png?d=1786472448" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d63e54294c990165ec306a2818cf4573/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Премьер HD 50fps
+http://tv.bcumedia.pro/d63e54294c990165ec306a2818cf4573/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Страна" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6467d0471541ce1bf3afe3e4d11f4377.png?d=1792065683" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/6467d0471541ce1bf3afe3e4d11f4377/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Страна HD
+http://tv.bcumedia.pro/6467d0471541ce1bf3afe3e4d11f4377/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Футбол 1" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/94de502ffcf196ab78801841206c642d.png?d=1795785055" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/94de502ffcf196ab78801841206c642d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Футбол 1 HD
+http://tv.bcumedia.pro/94de502ffcf196ab78801841206c642d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Футбол 1" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/9a67d678780d162178d709d9569f058d.png?d=1779546639" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/9a67d678780d162178d709d9569f058d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Футбол 1 HD 50fps
+http://tv.bcumedia.pro/9a67d678780d162178d709d9569f058d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Футбол 2" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/82173d67718d9564d91739037224daee.png?d=1791639077" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/82173d67718d9564d91739037224daee/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Футбол 2 HD
+http://tv.bcumedia.pro/82173d67718d9564d91739037224daee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Футбол 3" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b7de02034e087e387c7dab3de2e6b9f6.png?d=1793513449" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b7de02034e087e387c7dab3de2e6b9f6/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Футбол 3 HD
+http://tv.bcumedia.pro/b7de02034e087e387c7dab3de2e6b9f6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Матч! Футбол 3" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/3ba8a8b28a85f4c30ba63ca4dd81f83d.png?d=1779546639" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/3ba8a8b28a85f4c30ba63ca4dd81f83d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Матч! Футбол 3 HD 50fps
+http://tv.bcumedia.pro/3ba8a8b28a85f4c30ba63ca4dd81f83d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ТВ Спорт HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/2735bf9bcb34d0c67285092b1f3a255a.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/2735bf9bcb34d0c67285092b1f3a255a/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",ТВ Спорт HD
+http://tv.bcumedia.pro/2735bf9bcb34d0c67285092b1f3a255a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Старт HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/5f19c04cb397c452a5afdb90e6ed2283.png?d=1792243820" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5f19c04cb397c452a5afdb90e6ed2283/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Старт HD
+http://tv.bcumedia.pro/5f19c04cb397c452a5afdb90e6ed2283/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Старт Триумф HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/94d07a38a8bf813c0f8ec2e218301c74.png?d=1792243820" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/94d07a38a8bf813c0f8ec2e218301c74/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Старт Триумф HD
+http://tv.bcumedia.pro/94d07a38a8bf813c0f8ec2e218301c74/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Суспильне спорт HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/0210839fb0ac35051086209dbb26330e.png?d=1786954842" catchup-days="0",Суспильне спорт HD
+http://tv.bcumedia.pro/0210839fb0ac35051086209dbb26330e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Точка отрыва HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/54929e7a75600540e0bac6968c0bd9d6.png?d=1792065683" catchup-days="0",Точка отрыва HD
+http://tv.bcumedia.pro/54929e7a75600540e0bac6968c0bd9d6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Удар HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/1c759005fcf50970e945b1fcf4985a9a.png?d=1792243820" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1c759005fcf50970e945b1fcf4985a9a/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Удар HD
+http://tv.bcumedia.pro/1c759005fcf50970e945b1fcf4985a9a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Футбол" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/715fef8704497096cf06a1069be0d9b4.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/715fef8704497096cf06a1069be0d9b4/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Футбол HD
+http://tv.bcumedia.pro/715fef8704497096cf06a1069be0d9b4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мяч HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/68f58ff03e8ab893300c97b32046c5e0.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/68f58ff03e8ab893300c97b32046c5e0/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Мяч HD
+http://tv.bcumedia.pro/68f58ff03e8ab893300c97b32046c5e0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Хоккей ТВ HD" group-title="⚽🏒 Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/23e9934bbea5a408a8c747e4a75438b2.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/23e9934bbea5a408a8c747e4a75438b2/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Хоккей ТВ HD
+http://tv.bcumedia.pro/23e9934bbea5a408a8c747e4a75438b2/video.m3u8?token=z68cdxrqxk
+
+```
+
+
+
+
 
 
 
@@ -1847,11 +2172,11 @@ http://taptv.ru/channel/HY9AG1DW6N133MM4EC/7825657715.m3u8
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/9645060081.m3u8
 #EXTINF:-1 group-title="⚽️ Спорт",KHL Prime HD 50
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/5518310699.m3u8
-#EXTINF:-1 group-title="⚽️ Спорт",Megogo Спорт HD
+#EXTINF:-1 group-title="⚽️ Спорт",Megogo HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/1360045299.m3u8
-#EXTINF:-1 group-title="⚽️ Спорт",Окко Спорт HD
+#EXTINF:-1 group-title="⚽️ Спорт",Окко HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/5819259791.m3u8
-#EXTINF:-1 group-title="⚽️ Спорт",Окко Спорт 2 HD
+#EXTINF:-1 group-title="⚽️ Спорт",Окко 2 HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/1973814420.m3u8
 #EXTINF:-1 group-title="⚽️ Спорт" catchup="shift" catchup-days="3",Окко Футбол HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/8256515704.m3u8
@@ -2143,7 +2468,7 @@ http://taptv.ru/channel/HY9AG1DW6N133MM4EC/8052691093.m3u8
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/4037548388.m3u8
 #EXTINF:-1 group-title="⚽️ Спорт",Хоккей ТВ HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/2321924296.m3u8
-#EXTINF:-1 group-title="⚽️ Спорт",ТВ Спорт HD
+#EXTINF:-1 group-title="⚽️ Спорт",ТВ HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/9786713071.m3u8
 #EXTINF:-1 group-title="⚽️ Спорт" catchup="shift" catchup-days="7",Мяч HD
 http://taptv.ru/channel/HY9AG1DW6N133MM4EC/7268627430.m3u8
