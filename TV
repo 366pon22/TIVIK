@@ -1,6 +1,4 @@
 
-
-#EXTM3U deinterlace=1 m3uautoload=1 url-tvg="http://iptvx.one/epg/epg_lite.xml.gz" catchup="append" catchup-days="4" catchup-source="?offset=-${offset}&utcstart=${timestamp}"
 #EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
@@ -823,344 +821,235 @@ http://taptv.ru/channel/HY9AG1DW6N133MM4EC/5848507113.m3u8
 
 
 
-#EXTINF:-1 group-title="🔎 Познавательные",Союз
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4697130037.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Здоровое ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5169268436.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Психология
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8485288027.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Успех
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3063815281.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Открытый мир
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4233744039.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",ЛДПР ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5051067054.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Хузур ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6691931160.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="cnl-eu",GNC [EU] HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1459927718.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Вместе-РФ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4426649421.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Кто есть кто
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1642398137.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Красная линия
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8295437965.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Загородный
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4511532525.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",RTД
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4638235505.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",RTД HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7117641254.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Экоспаскоми
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1168454021.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",365 дней ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7234695130.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Animal Planet
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4365428744.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Animal Planet HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4550042635.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Big Planet
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6131834327.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Big Planet HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2891245693.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Curiosity Stream HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6710096219.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Discovery Channel
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6835933231.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Discovery Channel HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2276897244.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",National Geographic
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3910261410.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",National Geographic HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2256497253.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Nat Geo Wild
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7476182017.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Nat Geo Wild HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7108996000.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Investigation Discovery
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4694704765.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Investigation Discovery HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7801701347.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Моя Стихия
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6747867367.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Моя Стихия HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3686985424.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",РЖД ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8353755748.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Конгресс ТВ HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3561992442.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Арт
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1868734167.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Неизвестная Россия HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6546054776.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",The Explorers HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7238339353.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-9155",TravelXP CEE 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3420334840.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-9155",TravelXP CEE HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3158087886.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Museum TV HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1708653602.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Museum TV 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3762551448.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Авто 24
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9829233301.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Авто 24 HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4769703894.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Точка отрыва
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2929835229.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Точка Отрыва HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8746543385.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Мужской
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9354369949.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Мужской HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8774998309.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Московский образовательный
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6091913429.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Еда
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4675411362.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",TravelXP 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9622698863.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Наша Тема
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7897078615.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-2242",World Fashion Channel orig
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3283797150.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Мама
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2948182698.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Связист ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3772644905.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Доктор
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8087680335.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Доктор HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7014101668.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Вопросы и ответы
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3363143460.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Время
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8966955323.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Зоо ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4142051209.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Живая Планета
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4087746159.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-3304",Museum TV HD FR
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1378507914.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Home 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6544157577.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Мы
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5885132592.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Insight UHD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2564387733.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Love Nature 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7867025007.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Наша Сибирь HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6600400955.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Наша Сибирь 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2447591681.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Научпоп HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4376981422.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Наше Наследие HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3365291364.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",TERRA
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1811837191.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",TERRA HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8383010419.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Travel Channel
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4821912924.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Travel Channel HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8275881425.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Discovery Science PL
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5508174809.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",FoodTime HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5921084438.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",FoodTime HD 50
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2486220000.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-2741",Food Network HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5477319983.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Живая природа HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1708848905.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Приключения HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6281279208.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Глазами Туриста HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4653320014.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Глазами Туриста 4K
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2097348310.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Большая Азия HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3225501636.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",DocuBox HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8095029257.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Диалоги о рыбалке HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6298094333.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Охотник и Рыболов HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2758544643.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Рыболов
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5989120575.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Загородный int HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6773340138.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Авто Плюс
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9742239445.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Авто Плюс HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9931553813.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Кухня
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7134091377.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Кухня HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3495830349.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Nano
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4821528917.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Nano HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2986424259.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Домашние Животные
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3398639197.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-1732",Надежда HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5907233252.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Океан
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5912749135.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Бобёр
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2934681524.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="bobior",Бобер HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6836990453.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Телекафе
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7029752408.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Усадьба
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7797025846.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Усадьба HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9298561383.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",English Club TV HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8843589360.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",English Class HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4814554618.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",History
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9680414625.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",History HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3948554734.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",H2
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4314328438.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",H2 HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8463193543.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",RTG HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9487600923.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",RTG TV
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2397657311.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Дикий
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4576834345.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Поехали!
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9405376038.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Galaxy
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7780860667.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Galaxy HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7150095978.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Охота и рыбалка
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8778800903.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Телепутешествия
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8044545389.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Тайна
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4279965812.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Оружие
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7575920209.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Пёс и Ко
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6016514871.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Fashion & Lifestyle
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6701426202.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Fashion TV HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4291311592.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Da Vinci
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7335025985.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-1755",НТВ Стиль жизни orig
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2091332147.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",НТВ Стиль HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7520177775.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",НТВ Право
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4333415100.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Первый Вегетарианский
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9858778409.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Кто Куда
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5599991415.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Т24
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2880280527.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Калейдоскоп ТВ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2880519353.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",История
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5444683561.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Outdoor Channel HD US
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1208166291.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Совершенно секретно
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9735114294.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",HGTV HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7613661360.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Travel+Adventure
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1222978000.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Travel+Adventure HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7580371926.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",TLC
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3514027437.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",TLC HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4572036879.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju Explore
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7121826456.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju Explore HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6916634149.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju History
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2036366367.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju History HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9026342479.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju Nature
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2301581521.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju Nature HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/6706071321.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",viju+ Planet HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3596320561.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",В мире животных HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5176559158.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Моя Планета
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9595219827.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Моя Планета HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8711429816.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Трофей
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3657076415.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Дикая охота HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5528928995.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Дикая рыбалка HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7961018398.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Наука 2.0 HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1560278259.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",ZooПарк
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8791684439.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",ZooПарк HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8913544770.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Загородная Жизнь
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7661796327.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",8 канал
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7891391140.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",ЕГЭ
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2613526602.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-id="eo-5600",Univer TV HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9937547599.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Первый космический HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/4185759272.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Мир Вокруг HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1008713544.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Вкус HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7297779829.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",Точка Рф HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3551284718.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные",DTX HD PL
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/5616239242.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-nauka.png",Наука
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1841545046.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-zoopark.png" tvg-id="eo-367",Зоопарк
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8664625774.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-travel-tv.png",Travel TV
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7897912013.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-this-is-bulgaria-hd.png",This is Bulgaria HD
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/1930321503.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-aurora-arte.png",Aurora Arte
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/9847492030.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-hgtn.png",HGTN
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/7176303608.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-better-life-nature-channel.png",Better Life Nature Channel
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/2099182060.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://taptv.ru/img2/tvcrate-ocean-tv.png",Ocean TV
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/3113318223.m3u8
-#EXTINF:-1 group-title="🔎 Познавательные" tvg-logo="https://tvcrate.com/noimage.png",Мистецтво на війні (Док.фільм)
-http://taptv.space/channel/HY9AG1DW6N133MM4EC/8924446714.m3u8
+
+
+#EXTINF:-1 tvg-id="Арсенал" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/7f39aa8166a42166c4a5ffb7abe24002.png?d=1787821256" catchup-days="0",Арсенал HD
+http://tv.bcumedia.pro/7f39aa8166a42166c4a5ffb7abe24002/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="365 Дней ТВ" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/170ff0413cc17e2087306abb90c9cca0.png?d=1792084881" catchup-days="0",365 Дней ТВ HD
+http://tv.bcumedia.pro/170ff0413cc17e2087306abb90c9cca0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Animal Planet HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/1e12beeb467c324903569e853ec676d1.png?d=1797331860" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1e12beeb467c324903569e853ec676d1/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Animal Planet HD
+http://tv.bcumedia.pro/1e12beeb467c324903569e853ec676d1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Big Planet HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b9e1f5b9f09001734370ad83852f534d.png?d=1792065683" catchup-days="0",Big Planet HD
+http://tv.bcumedia.pro/b9e1f5b9f09001734370ad83852f534d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Curiosity Stream HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/3707f6005f49213863bfd19d25c0f123.png?d=1792243821" catchup-days="0",Curiosity Stream HD
+http://tv.bcumedia.pro/3707f6005f49213863bfd19d25c0f123/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Da Vinci" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/e8da9e1afba6c9a408933d0ae9644088.png?d=1792077678" catchup-days="0",Da Vinci HD
+http://tv.bcumedia.pro/e8da9e1afba6c9a408933d0ae9644088/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Da Vinci Baltic HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/46c74434867de994a93c2b3e08fc7428.png?d=1761758421" catchup-days="0",Da Vinci Baltic HD
+http://tv.bcumedia.pro/46c74434867de994a93c2b3e08fc7428/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Discovery Channel" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/278466aaacfce0a31ea59adec10d5e5c.png?d=1795444865" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/278466aaacfce0a31ea59adec10d5e5c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Discovery Channel HD
+http://tv.bcumedia.pro/278466aaacfce0a31ea59adec10d5e5c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="DocuBox HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b0dfe283bc337be74d50a4596eb06226.png?d=1792273873" catchup-days="0",DocuBox HD
+http://tv.bcumedia.pro/b0dfe283bc337be74d50a4596eb06226/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Food Network HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/818425028f07b4d8125edb865d9373ea.png?d=1792063883" catchup-days="0",Food Network HD
+http://tv.bcumedia.pro/818425028f07b4d8125edb865d9373ea/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Galaxy TV" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/87f5b8c382f346e5edb2a3d0516c1018.png?d=1787828443" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/87f5b8c382f346e5edb2a3d0516c1018/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Galaxy TV HD
+http://tv.bcumedia.pro/87f5b8c382f346e5edb2a3d0516c1018/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Точка РФ HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/79572a0daf9c6303360fdf1fa11174b1.png?d=1791887486" catchup-days="0",Точка РФ HD
+http://tv.bcumedia.pro/79572a0daf9c6303360fdf1fa11174b1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="HGTV HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/487feb9b27e742082f2054b797e6d5a4.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/487feb9b27e742082f2054b797e6d5a4/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",HGTV HD
+http://tv.bcumedia.pro/487feb9b27e742082f2054b797e6d5a4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="History 2 HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ec02a9af2a6d31dc4aa53aff8b581110.png?d=1793272219" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/ec02a9af2a6d31dc4aa53aff8b581110/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",History 2 HD
+http://tv.bcumedia.pro/ec02a9af2a6d31dc4aa53aff8b581110/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="History HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ca7107e1d44e9f5063b024bf52eeee46.png?d=1792068078" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/ca7107e1d44e9f5063b024bf52eeee46/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",History HD
+http://tv.bcumedia.pro/ca7107e1d44e9f5063b024bf52eeee46/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Investigation Discovery" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/524b5cbf37fff2cacb4f668f5053ae3d.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/524b5cbf37fff2cacb4f668f5053ae3d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Investigation Discovery HD
+http://tv.bcumedia.pro/524b5cbf37fff2cacb4f668f5053ae3d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Love Nature 4K" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/bfe63efff23343454b1609580e969787.png?d=1792067470" catchup-days="0",Love Nature 4K
+http://tv.bcumedia.pro/bfe63efff23343454b1609580e969787/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Museum 4K" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/3552d0b91e43f9fedcef36ad05aeb626.png?d=1772032516" catchup-days="0",Museum 4K
+http://tv.bcumedia.pro/3552d0b91e43f9fedcef36ad05aeb626/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Museum TV HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/58ab26cce238aa13ec3946230afc5b6e.png?d=1792243820" catchup-days="0",Museum TV HD
+http://tv.bcumedia.pro/58ab26cce238aa13ec3946230afc5b6e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="National Geographic" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/2314fd25a64d8e11bcea9101331aa5ac.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/2314fd25a64d8e11bcea9101331aa5ac/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",National Geographic HD
+http://tv.bcumedia.pro/2314fd25a64d8e11bcea9101331aa5ac/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="National Geographic Wild" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/7fec12a3178f6ba7efb5a453c.png?d=1791292880" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/7fec12a3178f6ba7efb5a453c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",National Geographic Wild HD
+http://tv.bcumedia.pro/7fec12a3178f6ba7efb5a453c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="RTG TV HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/eccd0a6b643733a947d519b4e85c2f1b.png?d=1767973517" catchup-days="0",RTG TV HD
+http://tv.bcumedia.pro/eccd0a6b643733a947d519b4e85c2f1b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="RTG TV" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/689da866492299dfc734246bab1d982a.png?d=1782083430" catchup-days="0",RTG TV
+http://tv.bcumedia.pro/689da866492299dfc734246bab1d982a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Terra HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/3e874c7ab7e81fedc389d9d306c8e.png?d=1792243821" catchup-days="0",Terra HD
+http://tv.bcumedia.pro/3e874c7ab7e81fedc389d9d306c8e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="The Explorers HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/38f634f05f2fd4b13d8355451122901b.png?d=1792067470" catchup-days="0",The Explorers HD
+http://tv.bcumedia.pro/38f634f05f2fd4b13d8355451122901b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TLC HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b5bd50fb15372292de10c76adab78926.png?d=1791292880" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b5bd50fb15372292de10c76adab78926/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",TLC HD
+http://tv.bcumedia.pro/b5bd50fb15372292de10c76adab78926/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TLC Pan Regional HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0251a1e8ea45da7f183a66718b339852.png?d=1794819662" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/0251a1e8ea45da7f183a66718b339852/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",TLC Pan Regional HD
+http://tv.bcumedia.pro/0251a1e8ea45da7f183a66718b339852/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Top Secret" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/453a3ffac536a166c85fd74293815c48.png?d=1792068078" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/453a3ffac536a166c85fd74293815c48/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Top Secret
+http://tv.bcumedia.pro/453a3ffac536a166c85fd74293815c48/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Travel + Adventure HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/21b8d789cea1590fbd59be2780d.png?d=1795454453" catchup-days="0",Travel + Adventure HD
+http://tv.bcumedia.pro/21b8d789cea1590fbd59be2780d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Travel Channel HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ed625f1c8febce412dacce850787f60f.png?d=1761815508" catchup-days="0",Travel Channel HD
+http://tv.bcumedia.pro/ed625f1c8febce412dacce850787f60f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Travelxp HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/20ab227c198379a248ec0aea67e3fdb2.png?d=1790168448" catchup-days="0",Travelxp HD
+http://tv.bcumedia.pro/20ab227c198379a248ec0aea67e3fdb2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viasat Explore HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/a3139d3fec9779c4eaec764348e51f29.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/a3139d3fec9779c4eaec764348e51f29/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viasat Explore HD
+http://tv.bcumedia.pro/a3139d3fec9779c4eaec764348e51f29/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viasat History HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/5bf983ce66bf1a91a298b0f517c25cbc.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5bf983ce66bf1a91a298b0f517c25cbc/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viasat History HD
+http://tv.bcumedia.pro/5bf983ce66bf1a91a298b0f517c25cbc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viasat Nature HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/75183282f4b316f504afe9f719c54bd6.png?d=1797335451" catchup-days="0",Viasat Nature HD
+http://tv.bcumedia.pro/75183282f4b316f504afe9f719c54bd6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viju Explore" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/d11d8945b86a2c00cd0761c0d2b13e39.png?d=1792069280" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d11d8945b86a2c00cd0761c0d2b13e39/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viju Explore HD
+http://tv.bcumedia.pro/d11d8945b86a2c00cd0761c0d2b13e39/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viju History HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/725f3e3832cbaab6b7045e44847583ec.png?d=1792069280" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/725f3e3832cbaab6b7045e44847583ec/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viju History HD
+http://tv.bcumedia.pro/725f3e3832cbaab6b7045e44847583ec/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viju Nature" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/c99775a46fb1972ea97f26a2dd0f848b.png?d=1792069280" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c99775a46fb1972ea97f26a2dd0f848b/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viju Nature HD
+http://tv.bcumedia.pro/c99775a46fb1972ea97f26a2dd0f848b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Viju+ Planet HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0e6a1a4c21a8aceb56199eba0d1.png?d=1792084881" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/0e6a1a4c21a8aceb56199eba0d1/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viju+ Planet HD
+http://tv.bcumedia.pro/0e6a1a4c21a8aceb56199eba0d1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Зоопарк" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/aaa0c2114e53204b739a7bfa37b92bd0.png?d=1793782230" catchup-days="0",Зоопарк HD
+http://tv.bcumedia.pro/aaa0c2114e53204b739a7bfa37b92bd0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Большая Азия" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/086a81e0ffd7c38b5beca78a09425d7b.png?d=1787815240" catchup-days="0",Большая Азия HD
+http://tv.bcumedia.pro/086a81e0ffd7c38b5beca78a09425d7b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="В мире животных HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ea3ca1fc06d8f6a3ef01c1e7c8c1899c.png?d=1792084881" catchup-days="0",В мире животных HD
+http://tv.bcumedia.pro/ea3ca1fc06d8f6a3ef01c1e7c8c1899c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Вопросы и ответы" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/92dc087913d650611a317346d470c379.png?d=1795782646" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/92dc087913d650611a317346d470c379/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Вопросы и ответы
+http://tv.bcumedia.pro/92dc087913d650611a317346d470c379/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Время" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/4eb20dfda929ed39ec9550d4fb37a5d1.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4eb20dfda929ed39ec9550d4fb37a5d1/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Время
+http://tv.bcumedia.pro/4eb20dfda929ed39ec9550d4fb37a5d1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Глазами туриста 4K" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/d03520721a50c9f2336fc32accadc926.png?d=1772032516" catchup-days="0",Глазами туриста 4K
+http://tv.bcumedia.pro/d03520721a50c9f2336fc32accadc926/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Глазами туриста HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/03e11b22b3472df93d40ff05fc73eb91.png?d=1792068676" catchup-days="0",Глазами туриста HD
+http://tv.bcumedia.pro/03e11b22b3472df93d40ff05fc73eb91/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Диалоги о рыбалке HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/1b753ebc647f3b96f1be8ce5e852.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Диалоги о рыбалке HD
+http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая охота HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/10bab22b2edd3694c29bb5f737437a1e.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая охота HD
+http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая рыбалка HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b623447fa96f2e4239cb4ba5c977ffc3.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая рыбалка HD
+http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикий" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/4076843ca7f6f40484fa4a015793616c.png?d=1785691848" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикий
+http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Доктор" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/2ac6a8c6c67e80103e70c18558d6b247.png?d=1792070485" catchup-days="0",Доктор HD
+http://tv.bcumedia.pro/2ac6a8c6c67e80103e70c18558d6b247/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Домашние животные" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/33261632c4c58bbd4ffc4290acdc72df.png?d=1726503618" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/33261632c4c58bbd4ffc4290acdc72df/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Домашние животные
+http://tv.bcumedia.pro/33261632c4c58bbd4ffc4290acdc72df/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Еда Премиум Int. HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/20e7d602c4ea3dac235881deb9063bd9.png?d=1792066879" catchup-days="0",Еда Премиум Int. HD
+http://tv.bcumedia.pro/20e7d602c4ea3dac235881deb9063bd9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Живая планета" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/85974d37bd95193585fa2f8166e70f5c.png?d=1792068078" catchup-days="0",Живая планета
+http://tv.bcumedia.pro/85974d37bd95193585fa2f8166e70f5c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Живая природа HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ff47c8da995c02e4e61ccf8d57d9c899.png?d=1792072283" catchup-days="0",Живая природа HD
+http://tv.bcumedia.pro/ff47c8da995c02e4e61ccf8d57d9c899/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Загородная жизнь HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b66ebcd66447441192dccbbce33ef.png?d=1785692442" catchup-days="0",Загородная жизнь HD
+http://tv.bcumedia.pro/b66ebcd66447441192dccbbce33ef/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Загородный" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/1607d861530e42ea3faadbcc939eae79.png?d=1787816433" catchup-days="0",Загородный
+http://tv.bcumedia.pro/1607d861530e42ea3faadbcc939eae79/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Загородный Int. HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/9ccf213c7f4691fe606b6933ca0d6eb9.png?d=1787833837" catchup-days="0",Загородный Int. HD
+http://tv.bcumedia.pro/9ccf213c7f4691fe606b6933ca0d6eb9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Зоо ТВ" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/457168c5645cf972be4c577540bc7eff.png?d=1792065683" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/457168c5645cf972be4c577540bc7eff/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Зоо ТВ
+http://tv.bcumedia.pro/457168c5645cf972be4c577540bc7eff/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="История" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/5f6d1e248ea63dd11c67b95dadeee532.png?d=1786467645" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5f6d1e248ea63dd11c67b95dadeee532/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",История
+http://tv.bcumedia.pro/5f6d1e248ea63dd11c67b95dadeee532/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Криминальное HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ee21ce82a353371d9092010449db6d60.png?d=1787814044" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/ee21ce82a353371d9092010449db6d60/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Криминальное HD
+http://tv.bcumedia.pro/ee21ce82a353371d9092010449db6d60/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Кухня ТВ HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/857e8ceaa341e45cf05076dbca275187.png?d=1792066879" catchup-days="0",Кухня HD
+http://tv.bcumedia.pro/857e8ceaa341e45cf05076dbca275187/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мир вокруг HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b66d3d53d63d46ebebaa8a6aa8b0f663.png?d=1787815240" catchup-days="0",Мир вокруг HD
+http://tv.bcumedia.pro/b66d3d53d63d46ebebaa8a6aa8b0f663/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Моя планета HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0847d13a08602614bb6b7822e5e1cb38.png?d=1787822434" catchup-days="0",Моя планета HD
+http://tv.bcumedia.pro/0847d13a08602614bb6b7822e5e1cb38/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Моя стихия HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0b52cbe5ac8b84d060f9f8ab32625945.png?d=1792243820" catchup-days="0",Моя стихия HD
+http://tv.bcumedia.pro/0b52cbe5ac8b84d060f9f8ab32625945/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Наука HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/fb7f0d9c3a8021ccb97dd8b6b4a6d9c2.png?d=1792084881" catchup-days="0",Наука HD
+http://tv.bcumedia.pro/fb7f0d9c3a8021ccb97dd8b6b4a6d9c2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Наша Сибирь 4K" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/95486cc811340f8fed6c541a8894b769.png?d=1793974265" catchup-days="0",Наша Сибирь 4K
+http://tv.bcumedia.pro/95486cc811340f8fed6c541a8894b769/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Наша Сибирь HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b2c1f2109d9a7f657e7b33deebb7b261.png?d=1792243820" catchup-days="0",Наша Сибирь HD
+http://tv.bcumedia.pro/b2c1f2109d9a7f657e7b33deebb7b261/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Наша тема HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/170c7715036875e5ea12c37a169b3f12.png?d=1787816433" catchup-days="0",Наша тема HD
+http://tv.bcumedia.pro/170c7715036875e5ea12c37a169b3f12/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Неизвестная планета" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/dc796d0cf44eca1a6629bfb1001e07a8.png?d=1792243820" catchup-days="0",Неизвестная планета
+http://tv.bcumedia.pro/dc796d0cf44eca1a6629bfb1001e07a8/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="НТВ Неизвестная Россия HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/d3aafa9646219db2af7652efd4981bf7.png?d=1792744444" catchup-days="0",НТВ Неизвестная Россия HD
+http://tv.bcumedia.pro/d3aafa9646219db2af7652efd4981bf7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Оружие" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/dfdb6b6ef2450a3800a9a9cb7414b029.png?d=1787815240" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/dfdb6b6ef2450a3800a9a9cb7414b029/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Оружие
+http://tv.bcumedia.pro/dfdb6b6ef2450a3800a9a9cb7414b029/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Охота и рыбалка" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/e7b73fb39bfc56fb6fca26e8f33fc0cb.png?d=1792243821" catchup-days="0",Охота и рыбалка HD
+http://tv.bcumedia.pro/e7b73fb39bfc56fb6fca26e8f33fc0cb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/952b9d9b804fd06e909e8c5dadf.png?d=1792070485" catchup-days="0",Охотник и рыболов HD
+http://tv.bcumedia.pro/952b9d9b804fd06e909e8c5dadf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Первый космический HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/499b7cc06a1d1861c2b9df891da3c8b1.png?d=1792084881" catchup-days="0",Первый космический HD
+http://tv.bcumedia.pro/499b7cc06a1d1861c2b9df891da3c8b1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Поехали! HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/9811d468207b5eee08c98101afcc678f.png?d=1792068078" catchup-days="0",Поехали! HD
+http://tv.bcumedia.pro/9811d468207b5eee08c98101afcc678f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Приключения HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/6298aea89ffd5782a4be554494a47787.png?d=1779433824" catchup-days="0",Приключения HD
+http://tv.bcumedia.pro/6298aea89ffd5782a4be554494a47787/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Ратник HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/670b02db8447a595eb833b5af0ce7c8f.png?d=1792273873" catchup-days="0",Ратник HD
+http://tv.bcumedia.pro/670b02db8447a595eb833b5af0ce7c8f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыбалка и охота" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/57b4e4ca784316bc440ded0af9a5adf3.png?d=1792065683" catchup-days="0",Рыбалка и охота HD
+http://tv.bcumedia.pro/57b4e4ca784316bc440ded0af9a5adf3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыболов" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b3890f3223b3040d69fe2404c159dace.png?d=1792065683" catchup-days="0",Рыболов HD
+http://tv.bcumedia.pro/b3890f3223b3040d69fe2404c159dace/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Усадьба" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/6065625ae173e2f61b8004f78c1d07b8.png?d=1792068078" catchup-days="0",Усадьба HD
+http://tv.bcumedia.pro/6065625ae173e2f61b8004f78c1d07b8/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Центральное телевидение" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/79feef49052777961ee66332c2536eac.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/79feef49052777961ee66332c2536eac/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Центральное телевидение
+http://tv.bcumedia.pro/79feef49052777961ee66332c2536eac/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Food Time HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/cbcd44ea33ab7ad6037f6d2ed568d6f0.png?d=1787813438" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/cbcd44ea33ab7ad6037f6d2ed568d6f0/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Food Time HD
+http://tv.bcumedia.pro/cbcd44ea33ab7ad6037f6d2ed568d6f0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Авто 24" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ee51075aef8c2dbf122acc0fc511e5dd.png?d=1792068676" catchup-days="0",Авто 24 HD
+http://tv.bcumedia.pro/ee51075aef8c2dbf122acc0fc511e5dd/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="National Geographic Estonia HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/dd521565c730627d8947ad229e8ce83c.png?d=1792063273" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/dd521565c730627d8947ad229e8ce83c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",National Geographic Estonia HD
+http://tv.bcumedia.pro/dd521565c730627d8947ad229e8ce83c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ONE Planet HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/4ec0486a86aba58bf383ca56ed1534fe.png?d=1793272219" catchup-days="0",ONE Planet HD
+http://tv.bcumedia.pro/4ec0486a86aba58bf383ca56ed1534fe/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Travel & Food HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/a24a97c7ee7f05fbd04ffa027e93a2ff.png?d=1793272219" catchup-days="0",Travel & Food HD
+http://tv.bcumedia.pro/a24a97c7ee7f05fbd04ffa027e93a2ff/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Travelxp 4K" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b1f3f4bccfb1afd9a2506ae96db8d200.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b1f3f4bccfb1afd9a2506ae96db8d200/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Travelxp 4K
+http://tv.bcumedia.pro/b1f3f4bccfb1afd9a2506ae96db8d200/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Аппетитный HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b5ff0d2dbe849698a0592c6e7f6271ff.png?d=1792068676" catchup-days="0",Аппетитный HD
+http://tv.bcumedia.pro/b5ff0d2dbe849698a0592c6e7f6271ff/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Вкус" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0fcef39578b6751e42f81dc96808dfbd.png?d=1792067470" catchup-days="0",Вкус HD
+http://tv.bcumedia.pro/0fcef39578b6751e42f81dc96808dfbd/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Воен ТВ HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/fc8c98161bee4c82f1da8454296c0d7c.png?d=1792273873" catchup-days="0",Воен ТВ HD
+http://tv.bcumedia.pro/fc8c98161bee4c82f1da8454296c0d7c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Время" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/1f4807b8fea613c5e2efcf37b39e38a7.png?d=1795612562" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1f4807b8fea613c5e2efcf37b39e38a7/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Время HD
+http://tv.bcumedia.pro/1f4807b8fea613c5e2efcf37b39e38a7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Еда HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b83278474ae64c632376651b442f05ae.png?d=1792072284" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b83278474ae64c632376651b442f05ae/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Еда HD
+http://tv.bcumedia.pro/b83278474ae64c632376651b442f05ae/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Загородный HD" group-title="🌍 Познавательные" catchup-days="0",Загородный HD
+http://tv.bcumedia.pro/98a5cc9ad5b86f9d3fa4aca9c8d6f94a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Здоровое ТВ" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/88b07c7a9bacacc33a818a6c6614cc0d.png?d=1792069877" catchup-days="0",Здоровое ТВ
+http://tv.bcumedia.pro/88b07c7a9bacacc33a818a6c6614cc0d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Здоровое ТВ HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/d0d79993a5fd046823d5a6ccfe79e1f7.png?d=1792065683" catchup-days="0",Здоровое ТВ HD
+http://tv.bcumedia.pro/d0d79993a5fd046823d5a6ccfe79e1f7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Зоо ТВ HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0617a62e3dad1113e9b2e2df1f12b6e3.png?d=1792571592" catchup-days="0",Зоо ТВ HD
+http://tv.bcumedia.pro/0617a62e3dad1113e9b2e2df1f12b6e3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="КтоКуда" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/7b677993d96c033e73fde76ba775c142.png?d=1792065683" catchup-days="0",КтоКуда
+http://tv.bcumedia.pro/7b677993d96c033e73fde76ba775c142/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Нано" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/a9c7dcae7cea38bc4652065b0bd56521.png?d=1787810434" catchup-days="0",Нано HD
+http://tv.bcumedia.pro/a9c7dcae7cea38bc4652065b0bd56521/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Научпоп HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/33ef6978ccd7529000bff588b2c61696.png?d=1792069877" catchup-days="0",Научпоп HD
+http://tv.bcumedia.pro/33ef6978ccd7529000bff588b2c61696/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Океан HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/76ad0ba100dd09c02cf9b28cfeb3de86.png?d=1787814044" catchup-days="0",Океан HD
+http://tv.bcumedia.pro/76ad0ba100dd09c02cf9b28cfeb3de86/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Первый вегетарианский HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/2e3c03a019ce33da08ec9adbdd47af80.png?d=1787821841" catchup-days="0",Первый вегетарианский HD
+http://tv.bcumedia.pro/2e3c03a019ce33da08ec9adbdd47af80/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Психология" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/5c3ed388039b08aae38355dd8d8785d6.png?d=1792069877" catchup-days="0",Психология
+http://tv.bcumedia.pro/5c3ed388039b08aae38355dd8d8785d6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Русская история HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/2df24847868f8476ae69a9c1224ac045.png?d=1792273873" catchup-days="0",Русская история HD
+http://tv.bcumedia.pro/2df24847868f8476ae69a9c1224ac045/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Союз" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/08c5c9fde103aa1bbf6737d2a7c97e5c.png?d=1787943642" catchup-days="0",Союз HD
+http://tv.bcumedia.pro/08c5c9fde103aa1bbf6737d2a7c97e5c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Телепутешествия" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/0523f58b3f17b7a18f666f560edd8eb8.png?d=1792571730" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/0523f58b3f17b7a18f666f560edd8eb8/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Телепутешествия
+http://tv.bcumedia.pro/0523f58b3f17b7a18f666f560edd8eb8/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Телепутешествия HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/c51d09a25bec148a9f92796a1fc32428.png?d=1792571741" catchup-days="0",Телепутешествия HD
+http://tv.bcumedia.pro/c51d09a25bec148a9f92796a1fc32428/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ТНВ Планета" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/f20492089d5dd359a555d8b5f52cb430.png?d=1781360034" catchup-days="0",ТНВ Планета
+http://tv.bcumedia.pro/f20492089d5dd359a555d8b5f52cb430/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ТНВ Татарстан" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/7411f1756920904f307d61aac9cad773.png?d=1781360044" catchup-days="0",ТНВ Татарстан
+http://tv.bcumedia.pro/7411f1756920904f307d61aac9cad773/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Центральное телевидение HD" group-title="🌍 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/72ef991ac68f64f9f66a1b5db1896be0.png?d=1792571768" catchup-days="0",Центральное телевидение HD
+http://tv.bcumedia.pro/72ef991ac68f64f9f66a1b5db1896be0/video.m3u8?token=z68cdxrqxk
+
+
+
+
+
+
+
+
+
 
 
 
