@@ -1067,172 +1067,7 @@ http://tv.bcumedia.pro/72ef991ac68f64f9f66a1b5db1896be0/video.m3u8?token=z68cdxr
 
 
 
-#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Солнце
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8722375990.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Детский мир
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2236772142.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Детский мир
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4796902345.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Детский мир HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2689804851.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Ani
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3710256650.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Ani
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9992930032.m3u8
-#EXTINF:-1 group-title="👶 Детские",Baby Time
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9724699305.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Baby TV
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3681395439.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",В гостях у сказки
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/6594793106.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",В гостях у сказки
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2788826086.m3u8
-#EXTINF:-1 group-title="👶 Детские",В гостях у сказки HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5799157259.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",СуперГерои
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/6581556920.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",СуперГерои
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2253510365.m3u8
-#EXTINF:-1 group-title="👶 Детские",СуперГерои HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8054630007.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",СТС Kids HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2803087379.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",СТС Kids HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4288625617.m3u8
-#EXTINF:-1 group-title="👶 Детские",Cartoon Classics
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3921332423.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Cartoon Network
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5531962803.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Cartoon Network HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2481402752.m3u8
-#EXTINF:-1 group-title="👶 Детские",Мульт
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3852958227.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Карусель
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8812653625.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Карусель
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2374686395.m3u8
-#EXTINF:-1 group-title="👶 Детские",Карусель HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8722408003.m3u8
-#EXTINF:-1 group-title="👶 Детские",Kids TV HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8343780115.m3u8
-#EXTINF:-1 group-title="👶 Детские",Лёва HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8873424411.m3u8
-#EXTINF:-1 group-title="👶 Детские",ТипТоп HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4316148168.m3u8
-#EXTINF:-1 group-title="👶 Детские",Чижик HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9718368366.m3u8
-#EXTINF:-1 group-title="👶 Детские",Funny Kids HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2943786956.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Tiji TV
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3231525777.m3u8
-#EXTINF:-1 group-title="👶 Детские",KinoKazka HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/6727244194.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Gametoon
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3244505352.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Nickelodeon
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/7867170890.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Nickelodeon
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3383359450.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Nickelodeon HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8505849559.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Nickelodeon HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1076056643.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",NickToons HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2575263835.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Nick Jr
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5132431696.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Nick Jr
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3055272880.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Cartoonito
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3335131676.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Cartoonito HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3997930378.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Тооку
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2725830505.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Уникум
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5245720913.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Уникум HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4002542710.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Уникум HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1796575356.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Da Vinci
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/7040432623.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Da Vinci Kids UA
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8666178837.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Тамыр
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4372410223.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Смайл ТВ
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4785075782.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Смайл ТВ
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2169015656.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Tiji TV
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2857825155.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Gulli
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9849396690.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Gulli
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2120671553.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Jim Jam
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1975575550.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Jim Jam
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9738240277.m3u8
-#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://taptv.ru/img2/jtx-online.png",JTX Online
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/7993596665.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Мульт
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8940131438.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Мульт
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2314444902.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Мульт HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3253621745.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Мульт HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4605735709.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",О!
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1962819387.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",О!
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/8548070015.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Радость моя
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1250850858.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Радость моя
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3020657066.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Рыжий
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1782598480.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Рыжий
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/7623635378.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Капитан Фантастика HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2688943900.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Капитан Фантастика HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3772353881.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Тамыр
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2761815831.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Мультиландия
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1660443758.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Мультиландия
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5331136162.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Мультиландия HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/4752661401.m3u8
-#EXTINF:-1 group-title="👶 Детские",Мультиландия HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/6744946697.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="3",Мультимузыка
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/5523425479.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Мультимузыка
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/6792911518.m3u8
-#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://taptv.ru/img2/hd-1.png",Мультимейшин HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2451854842.m3u8
-#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://taptv.ru/img2/6a0a878f1c5c407dbaee949b1f6e8587.png",Мультач HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3060165356.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",StrahTV Весёлая Карусель HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3215546950.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Ералаш HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2990263228.m3u8
-#EXTINF:-1 group-title="👶 Детские" catchup="shift" catchup-days="7",Кроха ТВ
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9671185375.m3u8
-#EXTINF:-1 group-title="👶 Детские",Сказки Зайки
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/1010599570.m3u8
-#EXTINF:-1 group-title="👶 Детские",Magic Disney HD
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/2179240529.m3u8
-#EXTINF:-1 group-title="👶 Детские",MYTV Kids
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/3963561492.m3u8
-#EXTINF:-1 group-title="👶 Детские",Том и Джерри
-https://taptv.space/channel/HY9AG1DW6N133MM4EC/9005567881.m3u8
+
 
 
 
@@ -1313,148 +1148,122 @@ http://195.64.140.147:10135/135
 
 
 
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="IPTVPLAYMultSkazki.tv" tvg-logo="https://i122.fastpic.org/big/2024/0112/65/b20ebb09af08ef55dbdffa919a047c65.png?md5=j6J6Ll7lDMFzkm2ymFC1LQ&expires=1735808400" ,IPTVPLAY МультСказкиᴴᴰ
-http://5.188.158.65:4040/IPTVPLAYMultSkazki.tv/video.m3u8?token=lqRGka5-YwwqF0
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://grizly.club/uploads/posts/2023-01/1674668760_grizly-club-p-mamontenok-klipart-7.png" ,Мамонтёнок
-http://85.192.10.131/hls/MamonRu/playlist.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="multimania-lv" tvg-logo="https://iptvx.one/picons/multimania-lv.png" ,Мультимания
-http://85.192.10.131/hls/MultimaniaRu/playlist.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="pingvin-lolo" ,Пингвин
-http://85.192.10.131/hls/pingvinru/playlist.m3u8
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://sun1-18.userapi.com/impg/3wTKbWOkV40EusaPbjXEDyi6UeHh1BkBbcobyA/LcdG8FnorVw.jpg?size=320x180&quality=95&sign=581d7a81262031a49b0af97e9659b062&c_uniq_tag=G27jnOh4kGwgfio3IEIblHNg8CUJKNC7KhJcbWxAfqA&type=video_thumb "tvg-name="Детский 0+",VK Детский 0+ᴴᴰ
-rtmp://vkvsd182.okcdn.ru/playback/9942884887405?stkn=9VVfByDOizlWlr_rfoRi8TpelV04alIYQ_0Jk3cI_HojytXGIOqVjegIFH3lVi14ozMs9MWxBP0&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://sun1-55.userapi.com/impg/KJT4FluspgwcXkWOnIBaDEzqTjniK8RxUoi3XQ/h0bSMWyPVUo.jpg?size=320x180&quality=95&sign=03dd9196a2dd8614691ab26ae9eb71a0&c_uniq_tag=oyxwBVop7HfYzGp7xvlkDSHV2QaSvafOzc-SKlc4hDE&type=video_thumb "tvg-name="Детский 6+",ВКОНТАКТЕ Детский 6+ᴴᴰ
-rtmp://vkvsd21.okcdn.ru/playback/9707377929063?stkn=DFG1rqI3FgXeZ_htnEwsbN6VQTD1f94i2q76f9zRxAS8Cfi2DmoeIt6qPK7S1qCXEQaRA_Cy79E&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://sun1-19.userapi.com/impg/t0bwliJ7nRQJP-j6bTQKm-KK1FT50dfhjDIS9A/5CDu9oDP4NI.jpg?size=320x180&quality=95&sign=57e4523e95e2cb84862f2f68e0ab6302&c_uniq_tag=hs6dVs-m1Om6oqEPgIKtIT552BtLOoKnbVqgLHaY7og&type=video_thumb " tvg-name="Мульт Развивайка",ВКОНТАКТЕ Мульт Развивайкаᴴᴰ
-rtmp://vkvsd163.okcdn.ru/playback/9617415285537?stkn=7rG8jAJ_-nsgBzwhMK0YMXnxU1lCKkv9ovPNX2TNniYZq7NsMZGTGN8xMQH1FHtYphA4-vhgtOs&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://sun1-19.userapi.com/impg/t0bwliJ7nRQJP-j6bTQKm-KK1FT50dfhjDIS9A/5CDu9oDP4NI.jpg?size=320x180&quality=95&sign=57e4523e95e2cb84862f2f68e0ab6302&c_uniq_tag=hs6dVs-m1Om6oqEPgIKtIT552BtLOoKnbVqgLHaY7og&type=video_thumb " tvg-name="Мульт Развивайка",ВКОНТАКТЕ Мульт Развивайкаᴴᴰ
-rtmp://vkvsd69.okcdn.ru/playback/9617415285537?stkn=c3xFITyET9hWVhzOauNBmXkqvc4EmpLHuIPymPixanZ_ZCSdPyOzAThYxRBPDfoYbrZMsNN5P7M&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/RCgvJhdQ/image.png" ,CHD TVᴴᴰ
-http://194.26.229.213/souzmultfilm/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://avatars.mds.yandex.net/get-ott/239697/2a00000173b9e6c0ae818f3aba1aaa8891ca/960x540" ,Чип и Дейлᴴᴰ
-http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://oktv.uz/Channels/ch_3017.png" ,Том и Джерри SD
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="http://1lot.tv/ch/8025.png" ,Маша и Медведь
-https://live20.bozztv.com/giatvplayout7/ushba79/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="http://1lot.tv/ch/8025.png" ,Маша и Медведь
-https://glb.bozztv.com/glb/ushba79/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://images.iptv.rt.ru/images/c6u74jbir4sslltto9g0.jpg" $ExtFilter="колобок",Маша и Медведь (EN)
-https://glb.bozztv.com/glb/ushba78/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://veranzo.ru/other/icons/Детское Кино.png" ,СССР МУЛЬТФИЛЬМЫ
-https://live20.bozztv.com/giatvplayout7/ushba80/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://images.live.vkvideo.ru/user/19154193/avatar?change_time=1769970711&croped=1&mh=140&mw=140 "tvg-name="FoxKids-Ремастеринг",FoxKids ремастерингᴴᴰ
-http://kinowalk.hopto.org/foxkids_remastered_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="http://epg.one/img2/7826.png" ,Disney XD HD
-http://kinowalk.hopto.org/kanaldisneyonline_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="disney-xd" tvg-logo="https://iptvx.one/picons/disney-channel-pl.png" ,DisneyXD HD
-http://kinowalk.hopto.org/disneyxd_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://pic.rutubelist.ru/user/79/02/79026df1c0ab34c9f7eeb50533c8298e.jpg?size=s" tvg-name="NikNik-TV",NikNik.ТВ SD
-rtmp://vkvsd51.okcdn.ru/playback/9747990391627?stkn=F8e6nFzL9oOzipSsxvG4GPfqzYEqKSUg8JFhCLunA6R6JbHG9P92oZiAZkgVnVmWQm_xueQU9pk&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://smotret.tv/images/fox-kids.jpg" tvg-name="NikNik-TV",NikNik.TV SD
-rtmp://vkvsd80.okcdn.ru/playback/9747990391627?stkn=2Lyi_Ax9qb3B6h3kwj94uaJDSdT0WZKvF4ZjgG64dyjskgckoNMd8hING9Mw1oHi8F-YwSfyqy8&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://smotret.tv/images/fox-kids.jpg" ,NikNik.TV SD
-https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" ,JTX Online SD
-http://kinowalk.hopto.org/jtxonline_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://jtx-online.ru/randomlogo/36.png" tvg-name="JTX Online",JTX Online SD
-https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" ,JTX Online SD
-https://kinowalk.hopto.org/jtxonline_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://img.catcast.tv/uploads/02102025/logos/49655-68de26fa1df20.png" tvg-name="Футурама",Futurama SD
-rtmp://vkvsd80.okcdn.ru/playback/9231228939170?stkn=uFv9-KNKZdHPR_25KX-aJxQWzQScl0lMDt7lIp3XdMBfKiZ_ef4ux87TNStrYusKJOqLIMnt3_w&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/960px-Big_buck_bunny_poster_big.jpg" ,BIGS BUGS BUNNY
-https://video1.getstreamhosting.com:1936/8116/8116/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/960px-Big_buck_bunny_poster_big.jpg" ,BIGS BUGS BUNNY
-https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/originals/77/fc/a2/77fca25ae64347c7318ef4b6fc34037c.png" tvg-name="ЮЖНЫЙ ПАРК",ЮЖНЫЙ ПАРК SD
-rtmp://vkvsd75.okcdn.ru/playback/8993430186980?stkn=hN4rGahMjAaq7g4ZVpd3E3465oyw-t1CYTdQPWM5khxh-VjqXjoDCUvA4pz3fgRSez8n77rydN0&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://kinowalk.hopto.org/web/image/271/128x128?unique=2026-04-19%2006:49:49.005553&access_token=bfdd2f15-29dc-4a9f-9fd9-8c88201c1357 " tvg-name="ГРИФФИНЫ", ГРИФФИНЫ SD
-rtmp://vkvsd230.okcdn.ru/playback/8134416411520?stkn=2NGXWooIibYkQMyZvKLVJizfC-RjA4Q9-KGsN4Dzkm8wTkCZ5Z3J329VaVSBrsTpqctjj27WPNU&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://avatars.mds.yandex.net/i?id=f381e43bcbc6d1c5b1f2cab6eee502c2_l-5889060-images-thumbs&n=13 " tvg-name="РИК И МОРТИ",РИК И МОРТИ SD
-rtmp://vkvsd228.okcdn.ru/playback/10137229994917?stkn=uF-qcmEstFzJRTk2k_pZQ1gq2MmP1WidLMkrmdavGcLp34x9bzBxhFHTQgs1Xg12RcMkQlS8LY4&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультStream 👶" tvg-id="no_epg_mult" tvg-logo="https://i.pinimg.com/736x/5a/44/8f/5a448f18a0d67d14fa8059fe533db32c.jpg" tvg-name="АМЕРИКАНСКИЙ ПАПАША",АМЕРИКАНСКИЙ ПАПАША SD
-rtmp://vkvsd231.okcdn.ru/playback/11465359305707?stkn=PIUE3dny2C4QQdgvRp723G_f32wBapMamWluh88g4eznQpqC_odKQvtAaQfbyQGzH5ahLjWN68yQ&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://ru-images-s.kinorium.com/movie/1080/107292.jpg?1768202679" tvg-name="ЦАРЬ ГОРЫ",ЦАРЬ ГОРЫ SD
-rtmp://vkvsd161.okcdn.ru/playback/15351150160784?stkn=mC5ByExAKVvC96-OuxLXDxyKmKG7Kt9--YIZVoYeCJ9dODsi0i9c6fzuto0Y8nwVTqKa221OJK-o&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://kinowalk.hopto.org/web/image/341/128x128?unique=2026-07-28%2012:05:20.347774&access_token=5fa38c99-16ab-4396-af71-4c31e9a03afb " tvg-name="TopMoment TV",TopMoment HD
-http://kinowalk.hopto.org/topmoment_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 1",Cartoon Head TV 1 SD
-rtmp://vkvsd199.okcdn.ru/playback/13508853902259?stkn=sCzWr7_00CelDfuiAhev9Uqe8WKfnXTOzDQ8Lgj6ARgwc6phRiz-pt6i-Yq1NpX8dGGiG28Nd3AA&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 2",Cartoon Head TV 2 SD
-rtmp://vkvsd60.okcdn.ru/playback/14060848557054?stkn=dPIS_1oqnIEuzshSCF2n-I2rHMWJtuaV8ynjujqQMHN_46y8TxiDA_05tyxY8AemFYcGW7XPvCBu&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 3",Cartoon Head TV 3 SD
-rtmp://vkvsd266.okcdn.ru/playback/14929384647507?stkn=KrTLNe1YP24yQvInxR0oSscqUzXuLFJJl9BGdr6DUH-5wu-4l8rBqkc85iK0BmljAPQUv55l9BWc&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 4",Cartoon Head TV 4 SD
-rtmp://vkvsd278.okcdn.ru/playback/13474169039795?stkn=teYFrlCUVUJIuLZBKQ1ImcQWv_fDnIhMXd5HG4rWpAxwu6JoihJenTZ1DOmwOyyp9gA3ALXtyP7K&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 5",Cartoon Head TV 5 SD
-rtmp://vkvsd254.okcdn.ru/playback/13579930184561?stkn=ZNzANBd1DgzBAnlORAm2BoUCCTtMVMrjyruaxwiXSoeOvZXk9ciYjkgomnoAjIshsv2j7U6rfJhC&uid=0&sp=uid,sp&sig=vlibqm4nyu
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 6",Cartoon Head TV 6 SD
-rtmp://vkvsd216.okcdn.ru/playback/14643073526732?stkn=8Z3zoYCi6eAwQHIui4O0TiR_yaQkdAjULmZMEFci0oIV9mntNdEiR7RXE2XOnt6T7KgUysDCWLAZ&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 7",Cartoon Head TV 7 SD
-rtmp://vkvsd244.okcdn.ru/playback/14261855857452?stkn=bd-7IN0MylhlmR7LPl1fHpOLGnPG-eb7wSGWlrGFRNPd7sfZxbM3Xu_5Zo_aqk12XVDSMj3AQief&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV 2",Cartoon Head TV 8 SD
-rtmp://vkvsd250.okcdn.ru/playback/14060848557054?stkn=2MZWRoxKdIzV2H9hdVWwb7cEjbuN2U4G1SVHlTo4Sd9g-JViCfu0FxGaNrhtPIubngOS1mw4kymj&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV Полнометражки!",Cartoon Head TV Полнометражки SD
-rtmp://vkvsd62.okcdn.ru/playback/15605286185795?stkn=0BfhzaS79rBPIuIp3ITDJ69MiJyoRjR4EFbewyaQ3Mgc8XQQP1HrUXEHAegtQLK3Wqxjdr4ma7JT&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI1IkfsHpSIw_uF89e4yDVWiOtYDqbpc4Fgw&s" tvg-name="Cartoon Head TV Полнометражки!",Cartoon Head TV Полнометражки SD
-rtmp://vkvsd79.okcdn.ru/playback/15605286185795?stkn=i0kgeALzpw-5qtWyIuA64C5ZUryIsfIBaZ7Fau--T-P77tsKjpiiPLfIn0oBtwiZI8r9-J2MlsMR&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://s6.iimage.su/s/25/goDhfX2xAjDBfI22WCiYpgEIGmTCAqX51E3sX8M3O.jpg" tvg-name="GrandF TV Масяня",GrandF TV Масяня SD
-http://62.141.35.207:8080/masiana/video.m3u8?token=WDJ_ON27CzbeN2
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://s10.iimage.su/s/09/gMcy8QwxaBXPvSA49VCd6psrgzHjNjfIke1pfHRbD.png" tvg-name="Кино FreeLive 3",Кино FreeLive SD
-rtmp://vkvsd265.okcdn.ru/playback/14747592633333?stkn=roju0B4qSdM9UAWNs560tdg9PdfhVB2NY0qJ-Yp731TeuykSNzfnGTbAap0b2YNc_Hc69QLOMpLn&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://files.kick.com/images/user/4412231/profile_image/conversion/e4f89350-351b-4539-bf5e-e88c9a2e4da9-fullsize.webp" ,ANIMESHO TV SD
-https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://oktv.uz/Channels/ch_3087.png" ,Cartoon Classics
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://kinowalk.hopto.org/web/image/362/128x128?unique=2026-08-18%2006:06:40.073859&access_token=975d1554-c87e-42f0-94dd-20a5867139f1 " tvg-name="Мультфильмы VHS",МУЛЬТФИЛЬМЫ НА VHS-ка HD
-http://kinowalk.hopto.org/myvhs_live
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="https://files.w.tv/profiles/users/019ee45d-478f-727f-8bab-7765c5cc0b3e/avatar/32032af8-1099-4a98-8c3f-9533d76b0390 "tvg-name="RE_BOOT", ПЕРЕЗАГРУЗИТЬ HD
-http://kinowalk.hopto.org/re_boot_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/max_808/db58a366849511.Y3JvcCwxMzQ4LDEwNTUsMCww.png" ,Kycman SD
-http://kinowalk.hopto.org/kycman_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" ,Wfliq SD
-http://kinowalk.hopto.org/wfliq_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" ,Grislytoe HD
-http://kinowalk.hopto.org/grislytoe_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_mult" ,Kirafreak HD
-http://kinowalk.hopto.org/kirafreak_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_cinema" tvg-logo="http://ttvrun.one/uploads/cQmXU2s0BRdS2sN6fkUifg9QC5FcdC.png" ,Play 4 Fun HD
-http://kinowalk.hopto.org/play4fun_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="zal-11-tricolor" tvg-logo="https://igora.ru/netcat_files/310/2282/1636194858_20_papik_pro_p_smeshariki_logotip_foto_20.png" ,Смешарики
-https://tinyurl.com/aleks-u-romki-47/18136/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="zal-10-tricolor" ,Советские Мультфильмы
-https://tinyurl.com/aleks-u-romki-47/18135/index.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="tvonkids" tvg-name="tvonkids",TVON Kids SD
-http://188.208.197.173:2580/tvonkids/video.m3u8?token=or1g1nall
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-logo="https://avatars.mds.yandex.net/i?id=0c6148fd35f61df9267454a3963c08d5_l-5244383-images-thumbs&n=13" tvg-name="Мамонтёнок ТВ", Мамонтёнок ТВ
-https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-logo="https://www.msk-ix.ru/images/8724378.png" tvg-name="Пингвин", Пингвин
-https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="multimania" tvg-logo="https://www.cableman.ru/sites/default/files/multimania.png" tvg-name="Мультимания", Мультимания
-https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-logo="https://movify.tv/storage/db-tvchannels/ott-logos/sXqgJNbJfzxHRmBvya9tEtlsS0ZWTQ-metaNTQ0YmZmYzgtOThiYy00MzQ3LTg3NDItYzNjMjg3NGU0ZWJhLnBuZw==-.png " tvg-name="Волк и Заяц", Волк и Заяц
-https://sirius.movify.tv/VilksUnZakis_Mpeg4/video.m3u8
-#EXTINF:-1 group-title="30.МультSTREAM 👶" tvg-id="no_epg_mult" tvg-logo="http://kinowalk.hopto.org/static-content/logo/389?unique=2026-08-28+10%3A44%3A27.482546&access_token=6e779780-a06b-4715-b6dd-a607775eda5f " tvg-name="Мир Ехо",Мир Ехо HD
-http://kinowalk.hopto.org/mirdobro_live
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_cinema" tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" , Маша и Медведь (англ.)
-https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_cinema" tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" , Маша и Медведь
-https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg_cinema" tvg-logo="https://i.ibb.co/qZJGKb4/image-15.png" ,СССР Мульты
-https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-id="no_epg" tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" ,Мульт СССР
-https://rpn3.bozztv.com/dvrfl07/ushba68/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Маша и Медведь
-https://lbgo.bozztv.com/07/ushba79/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мультфильмы
-https://lbgo.bozztv.com/07/ushba80/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="30.МультСтрим 👶" ,Том и Джерри SD
-https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
-
-
-
-
+#EXTINF:-1 tvg-id="Ani" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/29d1e2357d7c14db51e885053a58ec67.png?d=1792273873" catchup-days="0",Ani
+http://tv.bcumedia.pro/29d1e2357d7c14db51e885053a58ec67/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Baby Time" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/787840be5510a76ed2a586430fbd44d4.png?d=1792063273" catchup-days="0",Baby Time
+http://tv.bcumedia.pro/787840be5510a76ed2a586430fbd44d4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoon Classics Int. HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/95821c09c709f01b5f5b7d595399ec2f.png?d=1791532918" catchup-days="0",Cartoon Classics Int. HD
+http://tv.bcumedia.pro/95821c09c709f01b5f5b7d595399ec2f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoon Network" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/19d281ba42c600066ebaf016320720b3.png?d=1797342658" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/19d281ba42c600066ebaf016320720b3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Cartoon Network HD
+http://tv.bcumedia.pro/19d281ba42c600066ebaf016320720b3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Duck TV HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/721ab8612036427176313f530a5f6ba3.png?d=1785690032" catchup-days="0",Duck TV HD
+http://tv.bcumedia.pro/721ab8612036427176313f530a5f6ba3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="FamilyJam" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/a0a2ebb010384d0047b8330fa814bc62.png?d=1792066879" catchup-days="0",FamilyJam HD
+http://tv.bcumedia.pro/a0a2ebb010384d0047b8330fa814bc62/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Gulli Girl" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/ca0057efb0ddf4fbd2da8316d02ff41b.png?d=1792243821" catchup-days="0",Gulli Girl
+http://tv.bcumedia.pro/ca0057efb0ddf4fbd2da8316d02ff41b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KidZone Max HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/627f549dff310b5a0898f85bf26f5874.png?d=1797340853" catchup-days="0",KidZone Max HD
+http://tv.bcumedia.pro/627f549dff310b5a0898f85bf26f5874/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KinoKazka HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/71dd9b81edb838048e04a2c2841fbf36.png?d=1723911016" catchup-days="0",KinoKazka HD
+http://tv.bcumedia.pro/71dd9b81edb838048e04a2c2841fbf36/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nick Jr. Baltic HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/bbc1b5b64ad5e61e13f0e00ce233e0ff.png?d=1792063273" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/bbc1b5b64ad5e61e13f0e00ce233e0ff/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nick Jr. Baltic HD
+http://tv.bcumedia.pro/bbc1b5b64ad5e61e13f0e00ce233e0ff/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nickelodeon Baltic" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/642dbc5d5644d6016456fde90609a575.png?d=1792063273" catchup-days="0",Nickelodeon Baltic
+http://tv.bcumedia.pro/642dbc5d5644d6016456fde90609a575/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="NickToons HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/8569ee0e2fd91fbbc3f2dd0d2514fd02.png?d=1792063883" catchup-days="0",NickToons HD
+http://tv.bcumedia.pro/8569ee0e2fd91fbbc3f2dd0d2514fd02/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="TiJi" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/2d6c2cc54c8fb19668287681f55ba6d1.png?d=1792243821" catchup-days="0",TiJi
+http://tv.bcumedia.pro/2d6c2cc54c8fb19668287681f55ba6d1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="В гостях у сказки" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/9a2b9ca132b5687af389b1003bb5cd23.png?d=1791892874" catchup-days="0",В гостях у сказки HD
+http://tv.bcumedia.pro/9a2b9ca132b5687af389b1003bb5cd23/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Детский мир" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/5432c4125a8674c6a4cfb8f975f87708.png?d=1791291671" catchup-days="0",Детский мир HD
+http://tv.bcumedia.pro/5432c4125a8674c6a4cfb8f975f87708/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Капитан фантастика HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/1770e936d75789528c6f1cc29a76.png?d=1772032516" catchup-days="0",Капитан фантастика HD
+http://tv.bcumedia.pro/1770e936d75789528c6f1cc29a76/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Карусель" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/d7760ff677584fcec3610490a1a5e43e.png?d=1798476671" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d7760ff677584fcec3610490a1a5e43e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Карусель HD
+http://tv.bcumedia.pro/d7760ff677584fcec3610490a1a5e43e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Карусель Int." group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/29d5eaedec661dc1f619524fe506cbec.png?d=1792065079" catchup-days="0",Карусель Int.
+http://tv.bcumedia.pro/29d5eaedec661dc1f619524fe506cbec/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Лёва" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/01236ff0d07c6c0da953b5a098eb25da.png?d=1792068676" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/01236ff0d07c6c0da953b5a098eb25da/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Лёва HD
+http://tv.bcumedia.pro/01236ff0d07c6c0da953b5a098eb25da/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мама" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/356bb9fcb74d6d42f378068ad6bdd5a8.png?d=1792068078" catchup-days="0",Мама
+http://tv.bcumedia.pro/356bb9fcb74d6d42f378068ad6bdd5a8/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мульт" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/2ed0864f02468fc3484e47f69c1f8d6e.png?d=1795783862" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/2ed0864f02468fc3484e47f69c1f8d6e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Мульт HD
+http://tv.bcumedia.pro/2ed0864f02468fc3484e47f69c1f8d6e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мультиландия" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/07ec3bd2613f4e7903e26d0565a5a9ce.png?d=1792066879" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/07ec3bd2613f4e7903e26d0565a5a9ce/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Мультиландия HD
+http://tv.bcumedia.pro/07ec3bd2613f4e7903e26d0565a5a9ce/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Мультимузыка" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/bc7d82f427c44a9d2699a0f31e6b411d.png?d=1772032516" catchup-days="0",Мультимузыка
+http://tv.bcumedia.pro/bc7d82f427c44a9d2699a0f31e6b411d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыжий" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/e72ccc4429ba73f3f4a1806e1d41ed8f.png?d=1792243821" catchup-days="0",Рыжий
+http://tv.bcumedia.pro/e72ccc4429ba73f3f4a1806e1d41ed8f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Советские мультфильмы" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/fc0d82392a98cda60abca46ef45.png?d=1792243820" catchup-days="0",Советские мультфильмы HD
+http://tv.bcumedia.pro/fc0d82392a98cda60abca46ef45/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Солнце" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/0a791ac345ba9c97982016f2ba801666.png?d=1792068078" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/0a791ac345ba9c97982016f2ba801666/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Солнце
+http://tv.bcumedia.pro/0a791ac345ba9c97982016f2ba801666/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="СТС Kids" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/04643be9524575d2e84638bcbc439ee4.png?d=1791896486" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/04643be9524575d2e84638bcbc439ee4/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",СТС Kids HD
+http://tv.bcumedia.pro/04643be9524575d2e84638bcbc439ee4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="СуперГерои HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/94e3b2d8c1bdeaef6e5337eec429f6ef.png?d=1792243821" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/94e3b2d8c1bdeaef6e5337eec429f6ef/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",СуперГерои HD
+http://tv.bcumedia.pro/94e3b2d8c1bdeaef6e5337eec429f6ef/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Телеканал О!" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/d3c0431e864df6e7dc6db42ef454b3fb.png?d=1792065683" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d3c0431e864df6e7dc6db42ef454b3fb/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Телеканал О! HD
+http://tv.bcumedia.pro/d3c0431e864df6e7dc6db42ef454b3fb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ТипТоп HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/a93e4574cdf10a1ea6d2b0aa58db6d37.png?d=1792067470" catchup-days="0",ТипТоп HD
+http://tv.bcumedia.pro/a93e4574cdf10a1ea6d2b0aa58db6d37/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Детский" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/1ab2630cf044103c89c7770ab14a239b.png?d=1792065683" catchup-days="0",Детский HD
+http://tv.bcumedia.pro/1ab2630cf044103c89c7770ab14a239b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Чижик HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/52a01354ef0ed9a883264570e5247729.png?d=1792084881" catchup-days="0",Чижик HD
+http://tv.bcumedia.pro/52a01354ef0ed9a883264570e5247729/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="100 Детское HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/b7d335de3f7731a3ab40944d8ac5eccc.png?d=1792065683" catchup-days="0",100% Детское HD
+http://tv.bcumedia.pro/b7d335de3f7731a3ab40944d8ac5eccc/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoon Classics Russia HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/5793dd457ab71575b52a64d0852268b9.png?d=1792570564" catchup-days="0",Cartoon Classics Russia HD
+http://tv.bcumedia.pro/5793dd457ab71575b52a64d0852268b9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoon Network" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/1f1dd86af4cfe6e8ba1bea589b4e11ee.png?d=1797342658" catchup-days="0",Cartoon Network
+http://tv.bcumedia.pro/1f1dd86af4cfe6e8ba1bea589b4e11ee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoonito" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/217f4c81b4e7f9c45f20289bc38efe41.png?d=1795609860" catchup-days="0",Cartoonito
+http://tv.bcumedia.pro/217f4c81b4e7f9c45f20289bc38efe41/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Cartoonito HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/f91022004ce9aab1397c498ec1ee684b.png?d=1779719646" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/f91022004ce9aab1397c498ec1ee684b/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Cartoonito HD
+http://tv.bcumedia.pro/f91022004ce9aab1397c498ec1ee684b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Duck TV Plus HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/f472f4e8582818cfe371309aa3a91a1c.png?d=1768820533" catchup-days="0",Duck TV Plus HD
+http://tv.bcumedia.pro/f472f4e8582818cfe371309aa3a91a1c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="JimJam" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/31c01e25f4db50d00a47a379d3d64c98.png?d=1796838665" catchup-days="0",JimJam
+http://tv.bcumedia.pro/31c01e25f4db50d00a47a379d3d64c98/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Kids TV HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/2f6b5a8b7394e7aacdc7c3afb956c523.png?d=1792067470" catchup-days="0",Kids TV HD
+http://tv.bcumedia.pro/2f6b5a8b7394e7aacdc7c3afb956c523/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Kids TV Hit HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/8b614aac792945c4ee0ff33961802764.png?d=1792570696" catchup-days="0",Kids TV Hit HD
+http://tv.bcumedia.pro/8b614aac792945c4ee0ff33961802764/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="KidZone Mini HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/0b0ae50ff061c13026f2629c98fcad2d.png?d=1797340853" catchup-days="0",KidZone Mini HD
+http://tv.bcumedia.pro/0b0ae50ff061c13026f2629c98fcad2d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="MiniJam HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/65fc208d10a5c1601a502c81030e3ea2.png?d=1792069280" catchup-days="0",MiniJam HD
+http://tv.bcumedia.pro/65fc208d10a5c1601a502c81030e3ea2/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nick Jr." group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/0e693c110a4df9ecaaf6bf51d5aa4959.png?d=1797340853" catchup-days="0",Nick Jr.
+http://tv.bcumedia.pro/0e693c110a4df9ecaaf6bf51d5aa4959/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Nickelodeon HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/d8dab5d8122e05867dfeeb7eb31b8f89.png?d=1792063273" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d8dab5d8122e05867dfeeb7eb31b8f89/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Nickelodeon HD
+http://tv.bcumedia.pro/d8dab5d8122e05867dfeeb7eb31b8f89/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Topotoon HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/8d371f3d4ef088aa2e13038b4e62638f.png?d=1792571524" catchup-days="0",Topotoon HD
+http://tv.bcumedia.pro/8d371f3d4ef088aa2e13038b4e62638f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="U Kids" group-title="🧸 Детские" catchup-days="0",U Kids HD
+http://tv.bcumedia.pro/a058de5892ade21f5ea11538bca50c8c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="VHS-ка Детский" group-title="🧸 Детские" catchup-days="0",VHS-ка Детский HD
+http://tv.bcumedia.pro/88f649efb06bab45c9710b5032eed2cb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Yes Movies Kids HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/d558ae241d09f9c7165833264769f434.png?d=1792063883" catchup-days="0",Yes Movies Kids HD
+http://tv.bcumedia.pro/d558ae241d09f9c7165833264769f434/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Весёлые малыши HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/96aef2cdbe1640b9bdd08bc271b141ec.png?d=1792571572" catchup-days="0",Весёлые малыши HD
+http://tv.bcumedia.pro/96aef2cdbe1640b9bdd08bc271b141ec/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="ЙО-ЙО HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/a78116c088b1cca7cec0ee55d4e0e193.png?d=1796834459" catchup-days="0",ЙО-ЙО HD
+http://tv.bcumedia.pro/a78116c088b1cca7cec0ee55d4e0e193/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="КиноМульт" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/2b05043e9ea67ba21cdbb887370ae0ed.png?d=1792065683" catchup-days="0",КиноМульт
+http://tv.bcumedia.pro/2b05043e9ea67ba21cdbb887370ae0ed/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Радость моя" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/2567b14934abd385fed32c9b416353b5.png?d=1792065079" catchup-days="0",Радость моя
+http://tv.bcumedia.pro/2567b14934abd385fed32c9b416353b5/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыжий HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/46b369987106cc044de0f2d662dbe026.png?d=1792571711" catchup-days="0",Рыжий HD
+http://tv.bcumedia.pro/46b369987106cc044de0f2d662dbe026/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Смайлик ТВ HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/360fad5f72ea16e6208fcb26b58da88a.png?d=1779717894" catchup-days="0",Смайлик ТВ HD
+http://tv.bcumedia.pro/360fad5f72ea16e6208fcb26b58da88a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Тарарам HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/826223d09b8c4a290a9fcc84ac834d0b.png?d=1792065079" catchup-days="0",Тарарам HD
+http://tv.bcumedia.pro/826223d09b8c4a290a9fcc84ac834d0b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Умка" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/e85d5b2485b2915247f9e0a5198a0210.png?d=1792068676" catchup-days="0",Умка HD
+http://tv.bcumedia.pro/e85d5b2485b2915247f9e0a5198a0210/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Фантик HD" group-title="🧸 Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/b886280167f5b912630c58f8a6b23e75.png?d=1792571754" catchup-days="0",Фантик HD
+http://tv.bcumedia.pro/b886280167f5b912630c58f8a6b23e75/video.m3u8?token=z68cdxrqxk
 
 
 
